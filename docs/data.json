@@ -1,7 +1,12 @@
 {
- "genere_le": "2026-11-28T10:19:55+00:00",
- "verifie_le": "2026-11-28T10:19:55+00:00",
- "alertes": [],
+ "genere_le": "2026-11-29T10:18:04+00:00",
+ "verifie_le": "2026-11-29T10:18:04+00:00",
+ "alertes": [
+  {
+   "niveau": "avertissement",
+   "message": "1 article sans ISBN — son historique repart de zéro : Batman: Detective Comics by Ram V Omnibu"
+  }
+ ],
  "articles": [
   {
    "id": "9781401294052",
@@ -96,8 +101,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 79,
     "position_pct": 100,
     "rythme_jours": 20,
@@ -108,7 +113,7 @@
     "prix_habituel": 13.99,
     "ecart": -4.5,
     "ecart_pct": -32.2,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.8,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -235,8 +240,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 71,
+    "jours_suivi": 80,
+    "jours_observes": 72,
     "jours_moins_cher": 20,
     "position_pct": 18,
     "rythme_jours": 16,
@@ -247,7 +252,7 @@
     "prix_habituel": 30.49,
     "ecart": 7.0,
     "ecart_pct": 23.0,
-    "part_moins_cher_pct": 28.3,
+    "part_moins_cher_pct": 27.9,
     "deja_moins_cher": true,
     "saisir": true
    },
@@ -502,8 +507,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 58,
+    "jours_suivi": 80,
+    "jours_observes": 59,
     "jours_moins_cher": 8,
     "position_pct": 17,
     "rythme_jours": 7,
@@ -514,7 +519,7 @@
     "prix_habituel": 34.99,
     "ecart": 4.0,
     "ecart_pct": 11.4,
-    "part_moins_cher_pct": 13.8,
+    "part_moins_cher_pct": 13.5,
     "deja_moins_cher": true,
     "saisir": true
    },
@@ -661,11 +666,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 59,
-    "jours_observes": 59,
+    "jours_suivi": 60,
+    "jours_observes": 60,
     "jours_moins_cher": 45,
     "position_pct": 80,
-    "rythme_jours": 7,
+    "rythme_jours": 8,
     "amplitude_moyenne": 0.5,
     "mouvements": 8
    },
@@ -673,7 +678,7 @@
     "prix_habituel": 29.49,
     "ecart": -1.5,
     "ecart_pct": -5.1,
-    "part_moins_cher_pct": 76.2,
+    "part_moins_cher_pct": 74.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -796,11 +801,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 44,
-    "jours_observes": 44,
+    "jours_suivi": 45,
+    "jours_observes": 45,
     "jours_moins_cher": 41,
     "position_pct": 100,
-    "rythme_jours": 7,
+    "rythme_jours": 8,
     "amplitude_moyenne": 0.5,
     "mouvements": 6
    },
@@ -808,7 +813,7 @@
     "prix_habituel": 29.99,
     "ecart": -1.5,
     "ecart_pct": -5.0,
-    "part_moins_cher_pct": 93.3,
+    "part_moins_cher_pct": 91.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -943,8 +948,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 36,
-    "jours_observes": 36,
+    "jours_suivi": 37,
+    "jours_observes": 37,
     "jours_moins_cher": 14,
     "position_pct": 16,
     "rythme_jours": 5,
@@ -955,7 +960,7 @@
     "prix_habituel": 40.49,
     "ecart": 9.0,
     "ecart_pct": 22.2,
-    "part_moins_cher_pct": 39.0,
+    "part_moins_cher_pct": 37.9,
     "deja_moins_cher": true,
     "saisir": true
    },
@@ -1070,8 +1075,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 17,
     "position_pct": 50,
     "rythme_jours": 16,
@@ -1082,7 +1087,7 @@
     "prix_habituel": 33.99,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 21.7,
+    "part_moins_cher_pct": 21.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1253,8 +1258,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 21,
     "position_pct": 40,
     "rythme_jours": 8,
@@ -1265,7 +1270,7 @@
     "prix_habituel": 40.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 26.5,
+    "part_moins_cher_pct": 26.1,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1464,8 +1469,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 77,
-    "jours_observes": 59,
+    "jours_suivi": 78,
+    "jours_observes": 60,
     "jours_moins_cher": 30,
     "position_pct": 80,
     "rythme_jours": 8,
@@ -1473,10 +1478,10 @@
     "mouvements": 10
    },
    "affaire": {
-    "prix_habituel": 40.99,
-    "ecart": -0.5,
-    "ecart_pct": -1.2,
-    "part_moins_cher_pct": 50.8,
+    "prix_habituel": 41.49,
+    "ecart": 0.0,
+    "ecart_pct": 0.0,
+    "part_moins_cher_pct": 49.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1755,8 +1760,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 89,
     "rythme_jours": 4,
@@ -1767,7 +1772,7 @@
     "prix_habituel": 53.99,
     "ecart": -3.0,
     "ecart_pct": -5.6,
-    "part_moins_cher_pct": 96.2,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2082,8 +2087,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 90,
     "rythme_jours": 4,
@@ -2094,7 +2099,449 @@
     "prix_habituel": 53.99,
     "ecart": -3.0,
     "ecart_pct": -5.6,
+    "part_moins_cher_pct": 95.0,
+    "deja_moins_cher": true,
+    "saisir": false
+   },
+   "min_mensuel": null
+  },
+  {
+   "id": "9781506722443",
+   "titre": "Madman Library Edition Volume 1",
+   "artiste": "Michael Allred",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/443/9781506722443.jpg",
+   "url": "https://imusic.fr/music/9781506722443/michael-allred-2021-madman-library-edition-volume-1-livre-relie",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-11 - 2027-01-05",
+   "prix": 56.99,
+   "variation": -0.5,
+   "variation_pct": -0.9,
+   "variation_depuis": "2026-11-29T10:18+00:00",
+   "min_12m": 52.49,
+   "max_12m": 57.49,
+   "min_total": 52.49,
+   "max_total": 57.49,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-09-10",
+   "releves": 18,
+   "series": [
+    [
+     "2026-09-10T13:00+02:00",
+     52.49
+    ],
+    [
+     "2026-09-18T09:48+00:00",
+     52.99
+    ],
+    [
+     "2026-09-24T07:34+00:00",
+     53.49
+    ],
+    [
+     "2026-10-03T08:03+00:00",
+     53.99
+    ],
+    [
+     "2026-10-08T08:55+00:00",
+     54.49
+    ],
+    [
+     "2026-10-09T08:59+00:00",
+     53.99
+    ],
+    [
+     "2026-10-13T09:22+00:00",
+     54.49
+    ],
+    [
+     "2026-10-14T07:34+00:00",
+     53.99
+    ],
+    [
+     "2026-10-28T08:25+00:00",
+     54.49
+    ],
+    [
+     "2026-11-09T09:44+00:00",
+     54.99
+    ],
+    [
+     "2026-11-10T09:43+00:00",
+     54.49
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     55.49
+    ],
+    [
+     "2026-11-12T09:46+00:00",
+     55.99
+    ],
+    [
+     "2026-11-17T10:40+00:00",
+     56.49
+    ],
+    [
+     "2026-11-25T11:13+00:00",
+     56.99
+    ],
+    [
+     "2026-11-26T10:49+00:00",
+     57.49
+    ],
+    [
+     "2026-11-27T10:48+00:00",
+     56.99
+    ],
+    [
+     "2026-11-29T10:18+00:00",
+     56.99
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-09-10T13:00+02:00",
+     "disponible"
+    ],
+    [
+     "2026-11-28T10:19+00:00",
+     "indisponible"
+    ],
+    [
+     "2026-11-29T10:18+00:00",
+     "disponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-11-29T10:18+00:00",
+     "prix": 56.99,
+     "precedent": 56.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-28T10:19+00:00",
+     "prix": null,
+     "precedent": 56.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
+    },
+    {
+     "date": "2026-11-27T10:48+00:00",
+     "prix": 56.99,
+     "precedent": 57.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-26T10:49+00:00",
+     "prix": 57.49,
+     "precedent": 56.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-25T11:13+00:00",
+     "prix": 56.99,
+     "precedent": 56.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-17T10:40+00:00",
+     "prix": 56.49,
+     "precedent": 55.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-12T09:46+00:00",
+     "prix": 55.99,
+     "precedent": 55.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 55.49,
+     "precedent": 54.49,
+     "variation": 1.0,
+     "variation_pct": 1.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-10T09:43+00:00",
+     "prix": 54.49,
+     "precedent": 54.99,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-09T09:44+00:00",
+     "prix": 54.99,
+     "precedent": 54.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-28T08:25+00:00",
+     "prix": 54.49,
+     "precedent": 53.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-14T07:34+00:00",
+     "prix": 53.99,
+     "precedent": 54.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-13T09:22+00:00",
+     "prix": 54.49,
+     "precedent": 53.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-09T08:59+00:00",
+     "prix": 53.99,
+     "precedent": 54.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-08T08:55+00:00",
+     "prix": 54.49,
+     "precedent": 53.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-03T08:03+00:00",
+     "prix": 53.99,
+     "precedent": 53.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-24T07:34+00:00",
+     "prix": 53.49,
+     "precedent": 52.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-18T09:48+00:00",
+     "prix": 52.99,
+     "precedent": 52.49,
+     "variation": 0.5,
+     "variation_pct": 1.0,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-10T13:00+02:00",
+     "prix": 52.49,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": 80,
+    "jours_observes": 79,
+    "jours_moins_cher": 76,
+    "position_pct": 90,
+    "rythme_jours": 5,
+    "amplitude_moyenne": 0.53,
+    "mouvements": 16
+   },
+   "affaire": {
+    "prix_habituel": 53.99,
+    "ecart": -3.0,
+    "ecart_pct": -5.6,
     "part_moins_cher_pct": 96.2,
+    "deja_moins_cher": true,
+    "saisir": false
+   },
+   "min_mensuel": null
+  },
+  {
+   "id": "9781799508205",
+   "titre": "The Swamp Thing by Ram V and Mike Perkins Omnibus",
+   "artiste": "Ram V.",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/205/9781799508205.jpg",
+   "url": "https://imusic.fr/music/9781799508205/ram-v-2026-the-swamp-thing-by-ram-v-and-mike-perkins-omnibus-livre-relie",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-11 - 2027-01-05",
+   "prix": 56.99,
+   "variation": -23.5,
+   "variation_pct": -29.2,
+   "variation_depuis": "2026-11-29T10:18+00:00",
+   "min_12m": 55.49,
+   "max_12m": 82.99,
+   "min_total": 55.49,
+   "max_total": 82.99,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-11-10",
+   "releves": 9,
+   "series": [
+    [
+     "2026-11-10T09:43+00:00",
+     82.99
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     55.49
+    ],
+    [
+     "2026-11-12T09:46+00:00",
+     55.99
+    ],
+    [
+     "2026-11-17T10:40+00:00",
+     56.49
+    ],
+    [
+     "2026-11-25T11:13+00:00",
+     56.99
+    ],
+    [
+     "2026-11-26T10:49+00:00",
+     57.49
+    ],
+    [
+     "2026-11-27T10:48+00:00",
+     56.99
+    ],
+    [
+     "2026-11-28T10:19+00:00",
+     80.49
+    ],
+    [
+     "2026-11-29T10:18+00:00",
+     56.99
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-11-10T09:43+00:00",
+     "disponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-11-29T10:18+00:00",
+     "prix": 56.99,
+     "precedent": 80.49,
+     "variation": -23.5,
+     "variation_pct": -29.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-28T10:19+00:00",
+     "prix": 80.49,
+     "precedent": 56.99,
+     "variation": 23.5,
+     "variation_pct": 41.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-27T10:48+00:00",
+     "prix": 56.99,
+     "precedent": 57.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-26T10:49+00:00",
+     "prix": 57.49,
+     "precedent": 56.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-25T11:13+00:00",
+     "prix": 56.99,
+     "precedent": 56.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-17T10:40+00:00",
+     "prix": 56.49,
+     "precedent": 55.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-12T09:46+00:00",
+     "prix": 55.99,
+     "precedent": 55.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 55.49,
+     "precedent": 82.99,
+     "variation": -27.5,
+     "variation_pct": -33.1,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-10T09:43+00:00",
+     "prix": 82.99,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": 19,
+    "jours_observes": 19,
+    "jours_moins_cher": 14,
+    "position_pct": 5,
+    "rythme_jours": 2,
+    "amplitude_moyenne": 9.62,
+    "mouvements": 8
+   },
+   "affaire": {
+    "prix_habituel": 56.49,
+    "ecart": -0.5,
+    "ecart_pct": -0.9,
+    "part_moins_cher_pct": 74.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2361,8 +2808,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 77,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -2373,7 +2820,7 @@
     "prix_habituel": 66.49,
     "ecart": -3.5,
     "ecart_pct": -5.3,
-    "part_moins_cher_pct": 97.5,
+    "part_moins_cher_pct": 96.3,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2736,8 +3183,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 65,
     "position_pct": 17,
     "rythme_jours": 3,
@@ -2748,7 +3195,7 @@
     "prix_habituel": 66.49,
     "ecart": -3.5,
     "ecart_pct": -5.3,
-    "part_moins_cher_pct": 82.2,
+    "part_moins_cher_pct": 81.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3051,8 +3498,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -3063,7 +3510,7 @@
     "prix_habituel": 66.49,
     "ecart": -3.5,
     "ecart_pct": -5.3,
-    "part_moins_cher_pct": 96.2,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3366,8 +3813,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 77,
-    "jours_observes": 77,
+    "jours_suivi": 78,
+    "jours_observes": 78,
     "jours_moins_cher": 74,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -3378,7 +3825,7 @@
     "prix_habituel": 66.49,
     "ecart": -3.5,
     "ecart_pct": -5.3,
-    "part_moins_cher_pct": 96.1,
+    "part_moins_cher_pct": 94.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3705,8 +4152,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -3717,134 +4164,270 @@
     "prix_habituel": 66.49,
     "ecart": -3.5,
     "ecart_pct": -5.3,
-    "part_moins_cher_pct": 96.2,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
    "min_mensuel": null
   },
   {
-   "id": "9781799508205",
-   "titre": "The Swamp Thing by Ram V and Mike Perkins Omnibus",
-   "artiste": "Ram V.",
+   "id": "9781401294762",
+   "titre": "Lucifer Omnibus Volume 1",
+   "artiste": "Mike Carey",
    "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/205/9781799508205.jpg",
-   "url": "https://imusic.fr/music/9781799508205/ram-v-2026-the-swamp-thing-by-ram-v-and-mike-perkins-omnibus-livre-relie",
+   "image": "https://imusic.b-cdn.net/images/item/original/762/9781401294762.jpg",
+   "url": "https://imusic.fr/music/9781401294762/mike-carey-2019-lucifer-omnibus-volume-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-09 - 2026-12-16",
-   "prix": 80.49,
-   "variation": 23.5,
-   "variation_pct": 41.2,
-   "variation_depuis": "2026-11-28T10:19+00:00",
-   "min_12m": 55.49,
-   "max_12m": 82.99,
-   "min_total": 55.49,
-   "max_total": 82.99,
+   "livraison": "Livraison prévue 2026-12-11 - 2027-01-05",
+   "prix": 69.99,
+   "variation": 0.5,
+   "variation_pct": 0.7,
+   "variation_depuis": "2026-11-29T10:18+00:00",
+   "min_12m": 65.49,
+   "max_12m": 69.99,
+   "min_total": 65.49,
+   "max_total": 69.99,
    "plus_bas_12m": false,
    "plus_bas_total": false,
-   "suivi_depuis": "2026-11-10",
-   "releves": 8,
+   "suivi_depuis": "2026-09-10",
+   "releves": 18,
    "series": [
     [
-     "2026-11-10T09:43+00:00",
-     82.99
+     "2026-09-10T13:00+02:00",
+     65.49
+    ],
+    [
+     "2026-10-02T08:28+00:00",
+     65.99
+    ],
+    [
+     "2026-10-03T08:03+00:00",
+     66.49
+    ],
+    [
+     "2026-10-29T08:25+00:00",
+     66.99
+    ],
+    [
+     "2026-10-31T08:23+00:00",
+     66.49
+    ],
+    [
+     "2026-11-03T09:29+00:00",
+     66.99
+    ],
+    [
+     "2026-11-05T09:26+00:00",
+     66.49
+    ],
+    [
+     "2026-11-07T08:44+00:00",
+     66.99
     ],
     [
      "2026-11-11T09:19+00:00",
-     55.49
+     67.99
     ],
     [
      "2026-11-12T09:46+00:00",
-     55.99
+     68.49
     ],
     [
-     "2026-11-17T10:40+00:00",
-     56.49
+     "2026-11-13T09:28+00:00",
+     68.99
+    ],
+    [
+     "2026-11-18T10:05+00:00",
+     69.49
+    ],
+    [
+     "2026-11-20T09:58+00:00",
+     68.99
+    ],
+    [
+     "2026-11-22T09:43+00:00",
+     69.49
+    ],
+    [
+     "2026-11-23T10:42+00:00",
+     68.99
+    ],
+    [
+     "2026-11-24T12:25+00:00",
+     69.49
     ],
     [
      "2026-11-25T11:13+00:00",
-     56.99
+     69.99
     ],
     [
-     "2026-11-26T10:49+00:00",
-     57.49
-    ],
-    [
-     "2026-11-27T10:48+00:00",
-     56.99
-    ],
-    [
-     "2026-11-28T10:19+00:00",
-     80.49
+     "2026-11-29T10:18+00:00",
+     69.99
     ]
    ],
    "a_saisir": false,
    "statuts": [
     [
-     "2026-11-10T09:43+00:00",
+     "2026-09-10T13:00+02:00",
+     "disponible"
+    ],
+    [
+     "2026-11-26T10:49+00:00",
+     "indisponible"
+    ],
+    [
+     "2026-11-29T10:18+00:00",
      "disponible"
     ]
    ],
    "journal": [
     {
-     "date": "2026-11-28T10:19+00:00",
-     "prix": 80.49,
-     "precedent": 56.99,
-     "variation": 23.5,
-     "variation_pct": 41.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-27T10:48+00:00",
-     "prix": 56.99,
-     "precedent": 57.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
+     "date": "2026-11-29T10:18+00:00",
+     "prix": 69.99,
+     "precedent": 69.99,
+     "variation": null,
+     "variation_pct": null,
      "statut": "disponible"
     },
     {
      "date": "2026-11-26T10:49+00:00",
-     "prix": 57.49,
-     "precedent": 56.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
+     "prix": null,
+     "precedent": 69.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
     },
     {
      "date": "2026-11-25T11:13+00:00",
-     "prix": 56.99,
-     "precedent": 56.49,
+     "prix": 69.99,
+     "precedent": 69.49,
      "variation": 0.5,
-     "variation_pct": 0.9,
+     "variation_pct": 0.7,
      "statut": "disponible"
     },
     {
-     "date": "2026-11-17T10:40+00:00",
-     "prix": 56.49,
-     "precedent": 55.99,
+     "date": "2026-11-24T12:25+00:00",
+     "prix": 69.49,
+     "precedent": 68.99,
      "variation": 0.5,
-     "variation_pct": 0.9,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-23T10:42+00:00",
+     "prix": 68.99,
+     "precedent": 69.49,
+     "variation": -0.5,
+     "variation_pct": -0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-22T09:43+00:00",
+     "prix": 69.49,
+     "precedent": 68.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-20T09:58+00:00",
+     "prix": 68.99,
+     "precedent": 69.49,
+     "variation": -0.5,
+     "variation_pct": -0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-18T10:05+00:00",
+     "prix": 69.49,
+     "precedent": 68.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-13T09:28+00:00",
+     "prix": 68.99,
+     "precedent": 68.49,
+     "variation": 0.5,
+     "variation_pct": 0.7,
      "statut": "disponible"
     },
     {
      "date": "2026-11-12T09:46+00:00",
-     "prix": 55.99,
-     "precedent": 55.49,
+     "prix": 68.49,
+     "precedent": 67.99,
      "variation": 0.5,
-     "variation_pct": 0.9,
+     "variation_pct": 0.7,
      "statut": "disponible"
     },
     {
      "date": "2026-11-11T09:19+00:00",
-     "prix": 55.49,
-     "precedent": 82.99,
-     "variation": -27.5,
-     "variation_pct": -33.1,
+     "prix": 67.99,
+     "precedent": 66.99,
+     "variation": 1.0,
+     "variation_pct": 1.5,
      "statut": "disponible"
     },
     {
-     "date": "2026-11-10T09:43+00:00",
-     "prix": 82.99,
+     "date": "2026-11-07T08:44+00:00",
+     "prix": 66.99,
+     "precedent": 66.49,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-05T09:26+00:00",
+     "prix": 66.49,
+     "precedent": 66.99,
+     "variation": -0.5,
+     "variation_pct": -0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-03T09:29+00:00",
+     "prix": 66.99,
+     "precedent": 66.49,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-31T08:23+00:00",
+     "prix": 66.49,
+     "precedent": 66.99,
+     "variation": -0.5,
+     "variation_pct": -0.7,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-29T08:25+00:00",
+     "prix": 66.99,
+     "precedent": 66.49,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-03T08:03+00:00",
+     "prix": 66.49,
+     "precedent": 65.99,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-02T08:28+00:00",
+     "prix": 65.99,
+     "precedent": 65.49,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-10T13:00+02:00",
+     "prix": 65.49,
      "precedent": null,
      "variation": null,
      "variation_pct": null,
@@ -3852,19 +4435,310 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 18,
-    "jours_observes": 18,
-    "jours_moins_cher": 17,
-    "position_pct": 91,
-    "rythme_jours": 3,
-    "amplitude_moyenne": 7.64,
-    "mouvements": 7
+    "jours_suivi": 80,
+    "jours_observes": 77,
+    "jours_moins_cher": 76,
+    "position_pct": 100,
+    "rythme_jours": 5,
+    "amplitude_moyenne": 0.53,
+    "mouvements": 16
    },
    "affaire": {
-    "prix_habituel": 56.49,
-    "ecart": -24.0,
-    "ecart_pct": -42.5,
-    "part_moins_cher_pct": 94.5,
+    "prix_habituel": 66.49,
+    "ecart": -3.5,
+    "ecart_pct": -5.3,
+    "part_moins_cher_pct": 98.7,
+    "deja_moins_cher": true,
+    "saisir": false
+   },
+   "min_mensuel": null
+  },
+  {
+   "id": "9781779504999",
+   "titre": "JLA by Grant Morrison Omnibus",
+   "artiste": "Grant Morriso",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/999/9781779504999.jpg",
+   "url": "https://imusic.fr/music/9781779504999/grant-morriso-2020-jla-by-grant-morrison-omnibus-livre-relie",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-11 - 2027-01-05",
+   "prix": 82.99,
+   "variation": 0.5,
+   "variation_pct": 0.6,
+   "variation_depuis": "2026-11-25T11:13+00:00",
+   "min_12m": 77.49,
+   "max_12m": 82.99,
+   "min_total": 77.49,
+   "max_total": 82.99,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-09-10",
+   "releves": 20,
+   "series": [
+    [
+     "2026-09-10T13:00+02:00",
+     77.49
+    ],
+    [
+     "2026-09-30T08:30+00:00",
+     77.99
+    ],
+    [
+     "2026-10-03T08:03+00:00",
+     78.49
+    ],
+    [
+     "2026-10-08T08:55+00:00",
+     78.99
+    ],
+    [
+     "2026-10-10T08:27+00:00",
+     78.49
+    ],
+    [
+     "2026-10-13T09:22+00:00",
+     78.99
+    ],
+    [
+     "2026-10-16T07:06+00:00",
+     78.49
+    ],
+    [
+     "2026-10-24T07:15+00:00",
+     78.99
+    ],
+    [
+     "2026-10-30T08:35+00:00",
+     79.49
+    ],
+    [
+     "2026-10-31T08:23+00:00",
+     78.99
+    ],
+    [
+     "2026-11-04T09:06+00:00",
+     79.49
+    ],
+    [
+     "2026-11-05T09:26+00:00",
+     78.99
+    ],
+    [
+     "2026-11-07T08:44+00:00",
+     79.49
+    ],
+    [
+     "2026-11-10T09:43+00:00",
+     78.99
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     80.49
+    ],
+    [
+     "2026-11-12T09:46+00:00",
+     80.99
+    ],
+    [
+     "2026-11-13T09:28+00:00",
+     81.49
+    ],
+    [
+     "2026-11-17T10:40+00:00",
+     81.99
+    ],
+    [
+     "2026-11-24T12:25+00:00",
+     82.49
+    ],
+    [
+     "2026-11-25T11:13+00:00",
+     82.99
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-09-10T13:00+02:00",
+     "disponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-11-25T11:13+00:00",
+     "prix": 82.99,
+     "precedent": 82.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-24T12:25+00:00",
+     "prix": 82.49,
+     "precedent": 81.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-17T10:40+00:00",
+     "prix": 81.99,
+     "precedent": 81.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-13T09:28+00:00",
+     "prix": 81.49,
+     "precedent": 80.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-12T09:46+00:00",
+     "prix": 80.99,
+     "precedent": 80.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 80.49,
+     "precedent": 78.99,
+     "variation": 1.5,
+     "variation_pct": 1.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-10T09:43+00:00",
+     "prix": 78.99,
+     "precedent": 79.49,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-07T08:44+00:00",
+     "prix": 79.49,
+     "precedent": 78.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-05T09:26+00:00",
+     "prix": 78.99,
+     "precedent": 79.49,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-04T09:06+00:00",
+     "prix": 79.49,
+     "precedent": 78.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-31T08:23+00:00",
+     "prix": 78.99,
+     "precedent": 79.49,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-30T08:35+00:00",
+     "prix": 79.49,
+     "precedent": 78.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-24T07:15+00:00",
+     "prix": 78.99,
+     "precedent": 78.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-16T07:06+00:00",
+     "prix": 78.49,
+     "precedent": 78.99,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-13T09:22+00:00",
+     "prix": 78.99,
+     "precedent": 78.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-10T08:27+00:00",
+     "prix": 78.49,
+     "precedent": 78.99,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-08T08:55+00:00",
+     "prix": 78.99,
+     "precedent": 78.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-03T08:03+00:00",
+     "prix": 78.49,
+     "precedent": 77.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-30T08:30+00:00",
+     "prix": 77.99,
+     "precedent": 77.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-10T13:00+02:00",
+     "prix": 77.49,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": 80,
+    "jours_observes": 80,
+    "jours_moins_cher": 76,
+    "position_pct": 100,
+    "rythme_jours": 4,
+    "amplitude_moyenne": 0.55,
+    "mouvements": 19
+   },
+   "affaire": {
+    "prix_habituel": 78.99,
+    "ecart": -4.0,
+    "ecart_pct": -5.1,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4143,8 +5017,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -4155,7 +5029,7 @@
     "prix_habituel": 78.99,
     "ecart": -4.0,
     "ecart_pct": -5.1,
-    "part_moins_cher_pct": 96.2,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4434,8 +5308,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -4446,7 +5320,7 @@
     "prix_habituel": 78.99,
     "ecart": -4.0,
     "ecart_pct": -5.1,
-    "part_moins_cher_pct": 96.2,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4797,8 +5671,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
+    "jours_suivi": 80,
+    "jours_observes": 80,
     "jours_moins_cher": 76,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -4806,301 +5680,10 @@
     "mouvements": 25
    },
    "affaire": {
-    "prix_habituel": 78.49,
-    "ecart": -4.5,
-    "ecart_pct": -5.7,
-    "part_moins_cher_pct": 96.2,
-    "deja_moins_cher": true,
-    "saisir": false
-   },
-   "min_mensuel": null
-  },
-  {
-   "id": "9781779504999",
-   "titre": "JLA by Grant Morrison Omnibus",
-   "artiste": "Grant Morriso",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/999/9781779504999.jpg",
-   "url": "https://imusic.fr/music/9781779504999/grant-morriso-2020-jla-by-grant-morrison-omnibus-livre-relie",
-   "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-11 - 2027-01-05",
-   "prix": 82.99,
-   "variation": 0.5,
-   "variation_pct": 0.6,
-   "variation_depuis": "2026-11-25T11:13+00:00",
-   "min_12m": 77.49,
-   "max_12m": 82.99,
-   "min_total": 77.49,
-   "max_total": 82.99,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-09-10",
-   "releves": 20,
-   "series": [
-    [
-     "2026-09-10T13:00+02:00",
-     77.49
-    ],
-    [
-     "2026-09-30T08:30+00:00",
-     77.99
-    ],
-    [
-     "2026-10-03T08:03+00:00",
-     78.49
-    ],
-    [
-     "2026-10-08T08:55+00:00",
-     78.99
-    ],
-    [
-     "2026-10-10T08:27+00:00",
-     78.49
-    ],
-    [
-     "2026-10-13T09:22+00:00",
-     78.99
-    ],
-    [
-     "2026-10-16T07:06+00:00",
-     78.49
-    ],
-    [
-     "2026-10-24T07:15+00:00",
-     78.99
-    ],
-    [
-     "2026-10-30T08:35+00:00",
-     79.49
-    ],
-    [
-     "2026-10-31T08:23+00:00",
-     78.99
-    ],
-    [
-     "2026-11-04T09:06+00:00",
-     79.49
-    ],
-    [
-     "2026-11-05T09:26+00:00",
-     78.99
-    ],
-    [
-     "2026-11-07T08:44+00:00",
-     79.49
-    ],
-    [
-     "2026-11-10T09:43+00:00",
-     78.99
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     80.49
-    ],
-    [
-     "2026-11-12T09:46+00:00",
-     80.99
-    ],
-    [
-     "2026-11-13T09:28+00:00",
-     81.49
-    ],
-    [
-     "2026-11-17T10:40+00:00",
-     81.99
-    ],
-    [
-     "2026-11-24T12:25+00:00",
-     82.49
-    ],
-    [
-     "2026-11-25T11:13+00:00",
-     82.99
-    ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-09-10T13:00+02:00",
-     "disponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-25T11:13+00:00",
-     "prix": 82.99,
-     "precedent": 82.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-24T12:25+00:00",
-     "prix": 82.49,
-     "precedent": 81.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-17T10:40+00:00",
-     "prix": 81.99,
-     "precedent": 81.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-13T09:28+00:00",
-     "prix": 81.49,
-     "precedent": 80.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-12T09:46+00:00",
-     "prix": 80.99,
-     "precedent": 80.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 80.49,
-     "precedent": 78.99,
-     "variation": 1.5,
-     "variation_pct": 1.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-10T09:43+00:00",
-     "prix": 78.99,
-     "precedent": 79.49,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-07T08:44+00:00",
-     "prix": 79.49,
-     "precedent": 78.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-05T09:26+00:00",
-     "prix": 78.99,
-     "precedent": 79.49,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-04T09:06+00:00",
-     "prix": 79.49,
-     "precedent": 78.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-31T08:23+00:00",
-     "prix": 78.99,
-     "precedent": 79.49,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-30T08:35+00:00",
-     "prix": 79.49,
-     "precedent": 78.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-24T07:15+00:00",
-     "prix": 78.99,
-     "precedent": 78.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-16T07:06+00:00",
-     "prix": 78.49,
-     "precedent": 78.99,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-13T09:22+00:00",
-     "prix": 78.99,
-     "precedent": 78.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-10T08:27+00:00",
-     "prix": 78.49,
-     "precedent": 78.99,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-08T08:55+00:00",
-     "prix": 78.99,
-     "precedent": 78.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-03T08:03+00:00",
-     "prix": 78.49,
-     "precedent": 77.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-30T08:30+00:00",
-     "prix": 77.99,
-     "precedent": 77.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-10T13:00+02:00",
-     "prix": 77.49,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
-    "jours_moins_cher": 76,
-    "position_pct": 100,
-    "rythme_jours": 4,
-    "amplitude_moyenne": 0.55,
-    "mouvements": 19
-   },
-   "affaire": {
     "prix_habituel": 78.99,
     "ecart": -4.0,
     "ecart_pct": -5.1,
-    "part_moins_cher_pct": 96.2,
+    "part_moins_cher_pct": 95.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5355,8 +5938,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 66,
+    "jours_suivi": 80,
+    "jours_observes": 67,
     "jours_moins_cher": 52,
     "position_pct": 100,
     "rythme_jours": 7,
@@ -5367,569 +5950,54 @@
     "prix_habituel": 111.49,
     "ecart": -1.5,
     "ecart_pct": -1.3,
-    "part_moins_cher_pct": 78.8,
+    "part_moins_cher_pct": 77.6,
     "deja_moins_cher": true,
     "saisir": false
    },
    "min_mensuel": null
   },
   {
-   "id": "9781506722443",
-   "titre": "Madman Library Edition Volume 1",
-   "artiste": "Michael Allred",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/443/9781506722443.jpg",
-   "url": "https://imusic.fr/music/9781506722443/michael-allred-2021-madman-library-edition-volume-1-livre-relie",
-   "statut": "indisponible",
-   "livraison": "Date de livraison prévue inconnue",
-   "prix": null,
-   "variation": null,
-   "variation_pct": null,
-   "variation_depuis": null,
-   "min_12m": 52.49,
-   "max_12m": 57.49,
-   "min_total": 52.49,
-   "max_total": 57.49,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-09-10",
-   "releves": 17,
-   "series": [
-    [
-     "2026-09-10T13:00+02:00",
-     52.49
-    ],
-    [
-     "2026-09-18T09:48+00:00",
-     52.99
-    ],
-    [
-     "2026-09-24T07:34+00:00",
-     53.49
-    ],
-    [
-     "2026-10-03T08:03+00:00",
-     53.99
-    ],
-    [
-     "2026-10-08T08:55+00:00",
-     54.49
-    ],
-    [
-     "2026-10-09T08:59+00:00",
-     53.99
-    ],
-    [
-     "2026-10-13T09:22+00:00",
-     54.49
-    ],
-    [
-     "2026-10-14T07:34+00:00",
-     53.99
-    ],
-    [
-     "2026-10-28T08:25+00:00",
-     54.49
-    ],
-    [
-     "2026-11-09T09:44+00:00",
-     54.99
-    ],
-    [
-     "2026-11-10T09:43+00:00",
-     54.49
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     55.49
-    ],
-    [
-     "2026-11-12T09:46+00:00",
-     55.99
-    ],
-    [
-     "2026-11-17T10:40+00:00",
-     56.49
-    ],
-    [
-     "2026-11-25T11:13+00:00",
-     56.99
-    ],
-    [
-     "2026-11-26T10:49+00:00",
-     57.49
-    ],
-    [
-     "2026-11-27T10:48+00:00",
-     56.99
-    ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-09-10T13:00+02:00",
-     "disponible"
-    ],
-    [
-     "2026-11-28T10:19+00:00",
-     "indisponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-28T10:19+00:00",
-     "prix": null,
-     "precedent": 56.99,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "indisponible"
-    },
-    {
-     "date": "2026-11-27T10:48+00:00",
-     "prix": 56.99,
-     "precedent": 57.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-26T10:49+00:00",
-     "prix": 57.49,
-     "precedent": 56.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-25T11:13+00:00",
-     "prix": 56.99,
-     "precedent": 56.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-17T10:40+00:00",
-     "prix": 56.49,
-     "precedent": 55.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-12T09:46+00:00",
-     "prix": 55.99,
-     "precedent": 55.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 55.49,
-     "precedent": 54.49,
-     "variation": 1.0,
-     "variation_pct": 1.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-10T09:43+00:00",
-     "prix": 54.49,
-     "precedent": 54.99,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-09T09:44+00:00",
-     "prix": 54.99,
-     "precedent": 54.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-28T08:25+00:00",
-     "prix": 54.49,
-     "precedent": 53.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-14T07:34+00:00",
-     "prix": 53.99,
-     "precedent": 54.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-13T09:22+00:00",
-     "prix": 54.49,
-     "precedent": 53.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-09T08:59+00:00",
-     "prix": 53.99,
-     "precedent": 54.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-08T08:55+00:00",
-     "prix": 54.49,
-     "precedent": 53.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-03T08:03+00:00",
-     "prix": 53.99,
-     "precedent": 53.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-24T07:34+00:00",
-     "prix": 53.49,
-     "precedent": 52.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-18T09:48+00:00",
-     "prix": 52.99,
-     "precedent": 52.49,
-     "variation": 0.5,
-     "variation_pct": 1.0,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-10T13:00+02:00",
-     "prix": 52.49,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": null,
-    "jours_observes": null,
-    "jours_moins_cher": null,
-    "position_pct": null,
-    "rythme_jours": null,
-    "amplitude_moyenne": null,
-    "mouvements": null
-   },
-   "affaire": null,
-   "min_mensuel": null
-  },
-  {
-   "id": "9781401294762",
-   "titre": "Lucifer Omnibus Volume 1",
-   "artiste": "Mike Carey",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/762/9781401294762.jpg",
-   "url": "https://imusic.fr/music/9781401294762/mike-carey-2019-lucifer-omnibus-volume-1-livre-relie",
-   "statut": "indisponible",
-   "livraison": "Date de livraison prévue inconnue",
-   "prix": null,
-   "variation": null,
-   "variation_pct": null,
-   "variation_depuis": null,
-   "min_12m": 65.49,
-   "max_12m": 69.99,
-   "min_total": 65.49,
-   "max_total": 69.99,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-09-10",
-   "releves": 17,
-   "series": [
-    [
-     "2026-09-10T13:00+02:00",
-     65.49
-    ],
-    [
-     "2026-10-02T08:28+00:00",
-     65.99
-    ],
-    [
-     "2026-10-03T08:03+00:00",
-     66.49
-    ],
-    [
-     "2026-10-29T08:25+00:00",
-     66.99
-    ],
-    [
-     "2026-10-31T08:23+00:00",
-     66.49
-    ],
-    [
-     "2026-11-03T09:29+00:00",
-     66.99
-    ],
-    [
-     "2026-11-05T09:26+00:00",
-     66.49
-    ],
-    [
-     "2026-11-07T08:44+00:00",
-     66.99
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     67.99
-    ],
-    [
-     "2026-11-12T09:46+00:00",
-     68.49
-    ],
-    [
-     "2026-11-13T09:28+00:00",
-     68.99
-    ],
-    [
-     "2026-11-18T10:05+00:00",
-     69.49
-    ],
-    [
-     "2026-11-20T09:58+00:00",
-     68.99
-    ],
-    [
-     "2026-11-22T09:43+00:00",
-     69.49
-    ],
-    [
-     "2026-11-23T10:42+00:00",
-     68.99
-    ],
-    [
-     "2026-11-24T12:25+00:00",
-     69.49
-    ],
-    [
-     "2026-11-25T11:13+00:00",
-     69.99
-    ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-09-10T13:00+02:00",
-     "disponible"
-    ],
-    [
-     "2026-11-26T10:49+00:00",
-     "indisponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-26T10:49+00:00",
-     "prix": null,
-     "precedent": 69.99,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "indisponible"
-    },
-    {
-     "date": "2026-11-25T11:13+00:00",
-     "prix": 69.99,
-     "precedent": 69.49,
-     "variation": 0.5,
-     "variation_pct": 0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-24T12:25+00:00",
-     "prix": 69.49,
-     "precedent": 68.99,
-     "variation": 0.5,
-     "variation_pct": 0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-23T10:42+00:00",
-     "prix": 68.99,
-     "precedent": 69.49,
-     "variation": -0.5,
-     "variation_pct": -0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-22T09:43+00:00",
-     "prix": 69.49,
-     "precedent": 68.99,
-     "variation": 0.5,
-     "variation_pct": 0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-20T09:58+00:00",
-     "prix": 68.99,
-     "precedent": 69.49,
-     "variation": -0.5,
-     "variation_pct": -0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-18T10:05+00:00",
-     "prix": 69.49,
-     "precedent": 68.99,
-     "variation": 0.5,
-     "variation_pct": 0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-13T09:28+00:00",
-     "prix": 68.99,
-     "precedent": 68.49,
-     "variation": 0.5,
-     "variation_pct": 0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-12T09:46+00:00",
-     "prix": 68.49,
-     "precedent": 67.99,
-     "variation": 0.5,
-     "variation_pct": 0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 67.99,
-     "precedent": 66.99,
-     "variation": 1.0,
-     "variation_pct": 1.5,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-07T08:44+00:00",
-     "prix": 66.99,
-     "precedent": 66.49,
-     "variation": 0.5,
-     "variation_pct": 0.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-05T09:26+00:00",
-     "prix": 66.49,
-     "precedent": 66.99,
-     "variation": -0.5,
-     "variation_pct": -0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-03T09:29+00:00",
-     "prix": 66.99,
-     "precedent": 66.49,
-     "variation": 0.5,
-     "variation_pct": 0.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-31T08:23+00:00",
-     "prix": 66.49,
-     "precedent": 66.99,
-     "variation": -0.5,
-     "variation_pct": -0.7,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-29T08:25+00:00",
-     "prix": 66.99,
-     "precedent": 66.49,
-     "variation": 0.5,
-     "variation_pct": 0.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-03T08:03+00:00",
-     "prix": 66.49,
-     "precedent": 65.99,
-     "variation": 0.5,
-     "variation_pct": 0.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-02T08:28+00:00",
-     "prix": 65.99,
-     "precedent": 65.49,
-     "variation": 0.5,
-     "variation_pct": 0.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-10T13:00+02:00",
-     "prix": 65.49,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": null,
-    "jours_observes": null,
-    "jours_moins_cher": null,
-    "position_pct": null,
-    "rythme_jours": null,
-    "amplitude_moyenne": null,
-    "mouvements": null
-   },
-   "affaire": null,
-   "min_mensuel": null
-  },
-  {
-   "id": "9781799509066",
+   "id": "Batman: Detective Comics by Ram V Omnibus",
    "titre": "Batman: Detective Comics by Ram V Omnibus",
    "artiste": "Ram V.",
    "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/066/9781799509066.jpg",
-   "url": "https://imusic.fr/music/9781799509066/ram-v-2026-batman-detective-comics-by-ram-v-omnibus-livre-relie",
-   "statut": "indisponible",
-   "livraison": "Date de livraison prévue inconnue",
-   "prix": null,
+   "image": "Économisez 14%",
+   "url": "https://imusic.fr/page/wishlist/2c3a599d4000fa057640f5cc73d58781?sort=price&dir=asc&format=csv",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-11 - 2027-01-05",
+   "prix": 117.99,
    "variation": null,
    "variation_pct": null,
    "variation_depuis": null,
-   "min_12m": null,
-   "max_12m": null,
-   "min_total": null,
-   "max_total": null,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": null,
-   "releves": 0,
-   "series": [],
+   "min_12m": 117.99,
+   "max_12m": 117.99,
+   "min_total": 117.99,
+   "max_total": 117.99,
+   "plus_bas_12m": true,
+   "plus_bas_total": true,
+   "suivi_depuis": "2026-11-29",
+   "releves": 1,
+   "series": [
+    [
+     "2026-11-29T10:18+00:00",
+     117.99
+    ]
+   ],
    "a_saisir": false,
    "statuts": [
     [
-     "2026-11-03T09:29+00:00",
-     "indisponible"
+     "2026-11-29T10:18+00:00",
+     "disponible"
     ]
    ],
    "journal": [
     {
-     "date": "2026-11-03T09:29+00:00",
-     "prix": null,
+     "date": "2026-11-29T10:18+00:00",
+     "prix": 117.99,
      "precedent": null,
      "variation": null,
      "variation_pct": null,
-     "statut": "indisponible"
+     "statut": "disponible"
     }
    ],
    "indicateurs": {
