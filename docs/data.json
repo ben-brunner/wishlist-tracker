@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-30T11:30:08+00:00",
- "verifie_le": "2026-11-30T11:30:08+00:00",
+ "genere_le": "2026-12-01T19:10:18+00:00",
+ "verifie_le": "2026-12-01T19:10:18+00:00",
  "alertes": [
   {
    "niveau": "avertissement",
@@ -16,7 +16,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/052/9781401294052.jpg",
    "url": "https://imusic.fr/music/9781401294052/alan-moore-2019-batman-the-killing-joke-deluxe-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-10 - 2026-12-17",
+   "livraison": "Livraison prévue 2026-12-11 - 2026-12-18",
    "prix": 18.49,
    "variation": 4.5,
    "variation_pct": 32.2,
@@ -101,11 +101,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
+    "jours_suivi": 82,
+    "jours_observes": 82,
     "jours_moins_cher": 79,
     "position_pct": 100,
-    "rythme_jours": 20,
+    "rythme_jours": 21,
     "amplitude_moyenne": 1.5,
     "mouvements": 4
    },
@@ -113,11 +113,28 @@
     "prix_habituel": 13.99,
     "ecart": -4.5,
     "ecart_pct": -32.2,
-    "part_moins_cher_pct": 97.5,
+    "part_moins_cher_pct": 95.9,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     13.49
+    ],
+    [
+     "2026-10",
+     13.99
+    ],
+    [
+     "2026-11",
+     13.99
+    ],
+    [
+     "2026-12",
+     18.49
+    ]
+   ]
   },
   {
    "id": "9781779513441",
@@ -127,7 +144,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/441/9781779513441.jpg",
    "url": "https://imusic.fr/music/9781779513441/grant-morrison-2022-all-star-superman-the-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 23.49,
    "variation": 0.5,
    "variation_pct": 2.2,
@@ -240,8 +257,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 73,
+    "jours_suivi": 82,
+    "jours_observes": 74,
     "jours_moins_cher": 20,
     "position_pct": 18,
     "rythme_jours": 16,
@@ -252,11 +269,28 @@
     "prix_habituel": 30.49,
     "ecart": 7.0,
     "ecart_pct": 23.0,
-    "part_moins_cher_pct": 27.5,
+    "part_moins_cher_pct": 27.0,
     "deja_moins_cher": true,
     "saisir": true
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     30.49
+    ],
+    [
+     "2026-10",
+     22.49
+    ],
+    [
+     "2026-11",
+     21.99
+    ],
+    [
+     "2026-12",
+     23.49
+    ]
+   ]
   },
   {
    "id": "9781684157648",
@@ -266,7 +300,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/648/9781684157648.jpg",
    "url": "https://imusic.fr/music/9781684157648/james-tynion-iv-2021-something-is-killing-the-children-book-one-deluxe-edition-something-is-killing-the-children-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 31.49,
    "variation": 0.5,
    "variation_pct": 1.6,
@@ -519,8 +553,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 60,
+    "jours_suivi": 82,
+    "jours_observes": 61,
     "jours_moins_cher": 21,
     "position_pct": 25,
     "rythme_jours": 7,
@@ -531,11 +565,28 @@
     "prix_habituel": 34.99,
     "ecart": 3.5,
     "ecart_pct": 10.0,
-    "part_moins_cher_pct": 35.2,
+    "part_moins_cher_pct": 34.4,
     "deja_moins_cher": true,
     "saisir": true
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     34.99
+    ],
+    [
+     "2026-10",
+     35.49
+    ],
+    [
+     "2026-11",
+     29.99
+    ],
+    [
+     "2026-12",
+     31.49
+    ]
+   ]
   },
   {
    "id": "9781799500360",
@@ -545,7 +596,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/360/9781799500360.jpg",
    "url": "https://imusic.fr/music/9781799500360/n-k-jemisin-2025-far-sector-the-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 31.49,
    "variation": 0.5,
    "variation_pct": 1.6,
@@ -690,8 +741,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 61,
-    "jours_observes": 61,
+    "jours_suivi": 62,
+    "jours_observes": 62,
     "jours_moins_cher": 58,
     "position_pct": 100,
     "rythme_jours": 7,
@@ -702,11 +753,28 @@
     "prix_habituel": 29.49,
     "ecart": -2.0,
     "ecart_pct": -6.8,
-    "part_moins_cher_pct": 95.2,
+    "part_moins_cher_pct": 93.1,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     28.99
+    ],
+    [
+     "2026-10",
+     28.99
+    ],
+    [
+     "2026-11",
+     29.49
+    ],
+    [
+     "2026-12",
+     31.49
+    ]
+   ]
   },
   {
    "id": "9781799509219",
@@ -716,7 +784,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/219/9781799509219.jpg",
    "url": "https://imusic.fr/music/9781799509219/g-willow-wilson-2026-poison-ivy-deluxe-edition-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 31.49,
    "variation": 0.5,
    "variation_pct": 1.6,
@@ -825,8 +893,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 46,
-    "jours_observes": 46,
+    "jours_suivi": 47,
+    "jours_observes": 47,
     "jours_moins_cher": 41,
     "position_pct": 100,
     "rythme_jours": 8,
@@ -837,7 +905,7 @@
     "prix_habituel": 29.99,
     "ecart": -1.5,
     "ecart_pct": -5.0,
-    "part_moins_cher_pct": 89.1,
+    "part_moins_cher_pct": 86.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -851,7 +919,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/224/9781799503224.jpg",
    "url": "https://imusic.fr/music/9781799503224/tom-king-2025-the-human-target-by-tom-king-and-greg-smallwood-the-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 31.49,
    "variation": 0.5,
    "variation_pct": 1.6,
@@ -972,11 +1040,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 38,
-    "jours_observes": 38,
+    "jours_suivi": 39,
+    "jours_observes": 39,
     "jours_moins_cher": 14,
     "position_pct": 16,
-    "rythme_jours": 5,
+    "rythme_jours": 6,
     "amplitude_moyenne": 3.71,
     "mouvements": 7
    },
@@ -984,7 +1052,7 @@
     "prix_habituel": 31.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 36.9,
+    "part_moins_cher_pct": 35.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -998,7 +1066,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/032/9781799513032.jpg",
    "url": "https://imusic.fr/music/9781799513032/mark-waid-2026-kingdom-come-30th-anniversary-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 33.99,
    "variation": -0.5,
    "variation_pct": -1.4,
@@ -1099,8 +1167,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
+    "jours_suivi": 82,
+    "jours_observes": 82,
     "jours_moins_cher": 17,
     "position_pct": 50,
     "rythme_jours": 16,
@@ -1111,11 +1179,28 @@
     "prix_habituel": 33.99,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 21.1,
+    "part_moins_cher_pct": 20.8,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     33.49
+    ],
+    [
+     "2026-10",
+     33.49
+    ],
+    [
+     "2026-11",
+     33.99
+    ],
+    [
+     "2026-12",
+     33.99
+    ]
+   ]
   },
   {
    "id": "9781799508199",
@@ -1125,7 +1210,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/199/9781799508199.jpg",
    "url": "https://imusic.fr/music/9781799508199/mark-waid-2026-batman-superman-world-s-finest-deluxe-edition-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 40.49,
    "variation": -0.5,
    "variation_pct": -1.2,
@@ -1282,8 +1367,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
+    "jours_suivi": 82,
+    "jours_observes": 82,
     "jours_moins_cher": 21,
     "position_pct": 40,
     "rythme_jours": 8,
@@ -1294,393 +1379,28 @@
     "prix_habituel": 40.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 25.8,
+    "part_moins_cher_pct": 25.4,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
-  },
-  {
-   "id": "9781632159038",
-   "titre": "Saga Book Two - Saga",
-   "artiste": "Brian K Vaughan",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/038/9781632159038.jpg",
-   "url": "https://imusic.fr/music/9781632159038/brian-k-vaughan-2017-saga-book-two-saga-livre-relie",
-   "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2026-12-28",
-   "prix": 41.49,
-   "variation": -0.5,
-   "variation_pct": -1.2,
-   "variation_depuis": "2026-11-26T10:49+00:00",
-   "min_12m": 39.49,
-   "max_12m": 41.99,
-   "min_total": 39.49,
-   "max_total": 41.99,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-09-12",
-   "releves": 11,
-   "series": [
+   "min_mensuel": [
     [
-     "2026-09-12T11:35+00:00",
+     "2026-09",
      39.49
     ],
     [
-     "2026-09-17T10:02+00:00",
+     "2026-10",
      39.99
     ],
     [
-     "2026-10-11T08:46+00:00",
-     41.49
-    ],
-    [
-     "2026-10-19T07:43+00:00",
-     41.99
-    ],
-    [
-     "2026-10-23T07:27+00:00",
-     40.99
-    ],
-    [
-     "2026-10-31T08:23+00:00",
+     "2026-11",
      40.49
     ],
     [
-     "2026-11-02T09:25+00:00",
-     40.99
-    ],
-    [
-     "2026-11-07T08:44+00:00",
+     "2026-12",
      40.49
-    ],
-    [
-     "2026-11-08T08:57+00:00",
-     40.99
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     41.99
-    ],
-    [
-     "2026-11-26T10:49+00:00",
-     41.49
     ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-09-10T13:00+02:00",
-     "indisponible"
-    ],
-    [
-     "2026-09-12T11:35+00:00",
-     "disponible"
-    ],
-    [
-     "2026-09-23T07:43+00:00",
-     "indisponible"
-    ],
-    [
-     "2026-10-11T08:46+00:00",
-     "disponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-26T10:49+00:00",
-     "prix": 41.49,
-     "precedent": 41.99,
-     "variation": -0.5,
-     "variation_pct": -1.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 41.99,
-     "precedent": 40.99,
-     "variation": 1.0,
-     "variation_pct": 2.4,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-08T08:57+00:00",
-     "prix": 40.99,
-     "precedent": 40.49,
-     "variation": 0.5,
-     "variation_pct": 1.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-07T08:44+00:00",
-     "prix": 40.49,
-     "precedent": 40.99,
-     "variation": -0.5,
-     "variation_pct": -1.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-02T09:25+00:00",
-     "prix": 40.99,
-     "precedent": 40.49,
-     "variation": 0.5,
-     "variation_pct": 1.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-31T08:23+00:00",
-     "prix": 40.49,
-     "precedent": 40.99,
-     "variation": -0.5,
-     "variation_pct": -1.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-23T07:27+00:00",
-     "prix": 40.99,
-     "precedent": 41.99,
-     "variation": -1.0,
-     "variation_pct": -2.4,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-19T07:43+00:00",
-     "prix": 41.99,
-     "precedent": 41.49,
-     "variation": 0.5,
-     "variation_pct": 1.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-11T08:46+00:00",
-     "prix": 41.49,
-     "precedent": 39.99,
-     "variation": 1.5,
-     "variation_pct": 3.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-23T07:43+00:00",
-     "prix": null,
-     "precedent": 39.99,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "indisponible"
-    },
-    {
-     "date": "2026-09-17T10:02+00:00",
-     "prix": 39.99,
-     "precedent": 39.49,
-     "variation": 0.5,
-     "variation_pct": 1.3,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-12T11:35+00:00",
-     "prix": 39.49,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-10T13:00+02:00",
-     "prix": null,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "indisponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 61,
-    "jours_moins_cher": 30,
-    "position_pct": 80,
-    "rythme_jours": 8,
-    "amplitude_moyenne": 0.7,
-    "mouvements": 10
-   },
-   "affaire": {
-    "prix_habituel": 41.49,
-    "ecart": 0.0,
-    "ecart_pct": 0.0,
-    "part_moins_cher_pct": 49.1,
-    "deja_moins_cher": true,
-    "saisir": false
-   },
-   "min_mensuel": null
-  },
-  {
-   "id": "9781799508205",
-   "titre": "The Swamp Thing by Ram V and Mike Perkins Omnibus",
-   "artiste": "Ram V.",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/205/9781799508205.jpg",
-   "url": "https://imusic.fr/music/9781799508205/ram-v-2026-the-swamp-thing-by-ram-v-and-mike-perkins-omnibus-livre-relie",
-   "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 56.49,
-   "variation": -0.5,
-   "variation_pct": -0.9,
-   "variation_depuis": "2026-11-30T11:30+00:00",
-   "min_12m": 55.49,
-   "max_12m": 82.99,
-   "min_total": 55.49,
-   "max_total": 82.99,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-11-10",
-   "releves": 10,
-   "series": [
-    [
-     "2026-11-10T09:43+00:00",
-     82.99
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     55.49
-    ],
-    [
-     "2026-11-12T09:46+00:00",
-     55.99
-    ],
-    [
-     "2026-11-17T10:40+00:00",
-     56.49
-    ],
-    [
-     "2026-11-25T11:13+00:00",
-     56.99
-    ],
-    [
-     "2026-11-26T10:49+00:00",
-     57.49
-    ],
-    [
-     "2026-11-27T10:48+00:00",
-     56.99
-    ],
-    [
-     "2026-11-28T10:19+00:00",
-     80.49
-    ],
-    [
-     "2026-11-29T10:18+00:00",
-     56.99
-    ],
-    [
-     "2026-11-30T11:30+00:00",
-     56.49
-    ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-11-10T09:43+00:00",
-     "disponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-30T11:30+00:00",
-     "prix": 56.49,
-     "precedent": 56.99,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-29T10:18+00:00",
-     "prix": 56.99,
-     "precedent": 80.49,
-     "variation": -23.5,
-     "variation_pct": -29.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-28T10:19+00:00",
-     "prix": 80.49,
-     "precedent": 56.99,
-     "variation": 23.5,
-     "variation_pct": 41.2,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-27T10:48+00:00",
-     "prix": 56.99,
-     "precedent": 57.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-26T10:49+00:00",
-     "prix": 57.49,
-     "precedent": 56.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-25T11:13+00:00",
-     "prix": 56.99,
-     "precedent": 56.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-17T10:40+00:00",
-     "prix": 56.49,
-     "precedent": 55.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-12T09:46+00:00",
-     "prix": 55.99,
-     "precedent": 55.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 55.49,
-     "precedent": 82.99,
-     "variation": -27.5,
-     "variation_pct": -33.1,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-10T09:43+00:00",
-     "prix": 82.99,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": 20,
-    "jours_observes": 20,
-    "jours_moins_cher": 6,
-    "position_pct": 4,
-    "rythme_jours": 2,
-    "amplitude_moyenne": 8.61,
-    "mouvements": 9
-   },
-   "affaire": {
-    "prix_habituel": 56.49,
-    "ecart": 0.0,
-    "ecart_pct": 0.0,
-    "part_moins_cher_pct": 30.2,
-    "deja_moins_cher": true,
-    "saisir": false
-   },
-   "min_mensuel": null
+   ]
   },
   {
    "id": "9781401242381",
@@ -1690,11 +1410,11 @@
    "image": "https://imusic.b-cdn.net/images/item/original/381/9781401242381.jpg",
    "url": "https://imusic.fr/music/9781401242381/warren-ellis-2014-the-planetary-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 56.99,
-   "variation": -0.5,
-   "variation_pct": -0.9,
-   "variation_depuis": "2026-11-27T10:48+00:00",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 57.49,
+   "variation": 0.5,
+   "variation_pct": 0.9,
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 52.99,
    "max_12m": 57.49,
    "min_total": 52.99,
@@ -1702,7 +1422,7 @@
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 20,
+   "releves": 21,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -1783,6 +1503,10 @@
     [
      "2026-11-27T10:48+00:00",
      56.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     57.49
     ]
    ],
    "a_saisir": false,
@@ -1793,6 +1517,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 57.49,
+     "precedent": 56.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-27T10:48+00:00",
      "prix": 56.99,
@@ -1955,23 +1687,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
-    "position_pct": 89,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 81,
+    "position_pct": 100,
     "rythme_jours": 4,
     "amplitude_moyenne": 0.53,
-    "mouvements": 19
+    "mouvements": 20
    },
    "affaire": {
     "prix_habituel": 53.99,
-    "ecart": -3.0,
-    "ecart_pct": -5.6,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -3.5,
+    "ecart_pct": -6.5,
+    "part_moins_cher_pct": 98.8,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     52.99
+    ],
+    [
+     "2026-10",
+     53.49
+    ],
+    [
+     "2026-11",
+     53.99
+    ],
+    [
+     "2026-12",
+     56.99
+    ]
+   ]
   },
   {
    "id": "9781779506955",
@@ -1981,11 +1730,11 @@
    "image": "https://imusic.b-cdn.net/images/item/original/955/9781779506955.jpg",
    "url": "https://imusic.fr/music/9781779506955/alan-moore-2020-absolute-swamp-thing-by-alan-moore-volume-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 56.99,
-   "variation": -0.5,
-   "variation_pct": -0.9,
-   "variation_depuis": "2026-11-27T10:48+00:00",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 57.49,
+   "variation": 0.5,
+   "variation_pct": 0.9,
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 52.49,
    "max_12m": 57.49,
    "min_total": 52.49,
@@ -1993,7 +1742,7 @@
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 23,
+   "releves": 24,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -2086,6 +1835,10 @@
     [
      "2026-11-27T10:48+00:00",
      56.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     57.49
     ]
    ],
    "a_saisir": false,
@@ -2096,6 +1849,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 57.49,
+     "precedent": 56.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-27T10:48+00:00",
      "prix": 56.99,
@@ -2282,306 +2043,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
-    "position_pct": 90,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 81,
+    "position_pct": 100,
     "rythme_jours": 4,
     "amplitude_moyenne": 0.52,
-    "mouvements": 22
+    "mouvements": 23
    },
    "affaire": {
     "prix_habituel": 53.99,
-    "ecart": -3.0,
-    "ecart_pct": -5.6,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -3.5,
+    "ecart_pct": -6.5,
+    "part_moins_cher_pct": 98.8,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
-  },
-  {
-   "id": "9781506722443",
-   "titre": "Madman Library Edition Volume 1",
-   "artiste": "Michael Allred",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/443/9781506722443.jpg",
-   "url": "https://imusic.fr/music/9781506722443/michael-allred-2021-madman-library-edition-volume-1-livre-relie",
-   "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 56.99,
-   "variation": -0.5,
-   "variation_pct": -0.9,
-   "variation_depuis": "2026-11-29T10:18+00:00",
-   "min_12m": 52.49,
-   "max_12m": 57.49,
-   "min_total": 52.49,
-   "max_total": 57.49,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-09-10",
-   "releves": 18,
-   "series": [
+   "min_mensuel": [
     [
-     "2026-09-10T13:00+02:00",
+     "2026-09",
      52.49
     ],
     [
-     "2026-09-18T09:48+00:00",
-     52.99
-    ],
-    [
-     "2026-09-24T07:34+00:00",
+     "2026-10",
      53.49
     ],
     [
-     "2026-10-03T08:03+00:00",
+     "2026-11",
      53.99
     ],
     [
-     "2026-10-08T08:55+00:00",
-     54.49
-    ],
-    [
-     "2026-10-09T08:59+00:00",
-     53.99
-    ],
-    [
-     "2026-10-13T09:22+00:00",
-     54.49
-    ],
-    [
-     "2026-10-14T07:34+00:00",
-     53.99
-    ],
-    [
-     "2026-10-28T08:25+00:00",
-     54.49
-    ],
-    [
-     "2026-11-09T09:44+00:00",
-     54.99
-    ],
-    [
-     "2026-11-10T09:43+00:00",
-     54.49
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     55.49
-    ],
-    [
-     "2026-11-12T09:46+00:00",
-     55.99
-    ],
-    [
-     "2026-11-17T10:40+00:00",
-     56.49
-    ],
-    [
-     "2026-11-25T11:13+00:00",
-     56.99
-    ],
-    [
-     "2026-11-26T10:49+00:00",
-     57.49
-    ],
-    [
-     "2026-11-27T10:48+00:00",
-     56.99
-    ],
-    [
-     "2026-11-29T10:18+00:00",
+     "2026-12",
      56.99
     ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-09-10T13:00+02:00",
-     "disponible"
-    ],
-    [
-     "2026-11-28T10:19+00:00",
-     "indisponible"
-    ],
-    [
-     "2026-11-29T10:18+00:00",
-     "disponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-29T10:18+00:00",
-     "prix": 56.99,
-     "precedent": 56.99,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-28T10:19+00:00",
-     "prix": null,
-     "precedent": 56.99,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "indisponible"
-    },
-    {
-     "date": "2026-11-27T10:48+00:00",
-     "prix": 56.99,
-     "precedent": 57.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-26T10:49+00:00",
-     "prix": 57.49,
-     "precedent": 56.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-25T11:13+00:00",
-     "prix": 56.99,
-     "precedent": 56.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-17T10:40+00:00",
-     "prix": 56.49,
-     "precedent": 55.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-12T09:46+00:00",
-     "prix": 55.99,
-     "precedent": 55.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 55.49,
-     "precedent": 54.49,
-     "variation": 1.0,
-     "variation_pct": 1.8,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-10T09:43+00:00",
-     "prix": 54.49,
-     "precedent": 54.99,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-09T09:44+00:00",
-     "prix": 54.99,
-     "precedent": 54.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-28T08:25+00:00",
-     "prix": 54.49,
-     "precedent": 53.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-14T07:34+00:00",
-     "prix": 53.99,
-     "precedent": 54.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-13T09:22+00:00",
-     "prix": 54.49,
-     "precedent": 53.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-09T08:59+00:00",
-     "prix": 53.99,
-     "precedent": 54.49,
-     "variation": -0.5,
-     "variation_pct": -0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-08T08:55+00:00",
-     "prix": 54.49,
-     "precedent": 53.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-03T08:03+00:00",
-     "prix": 53.99,
-     "precedent": 53.49,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-24T07:34+00:00",
-     "prix": 53.49,
-     "precedent": 52.99,
-     "variation": 0.5,
-     "variation_pct": 0.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-18T09:48+00:00",
-     "prix": 52.99,
-     "precedent": 52.49,
-     "variation": 0.5,
-     "variation_pct": 1.0,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-10T13:00+02:00",
-     "prix": 52.49,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 80,
-    "jours_moins_cher": 76,
-    "position_pct": 90,
-    "rythme_jours": 5,
-    "amplitude_moyenne": 0.53,
-    "mouvements": 16
-   },
-   "affaire": {
-    "prix_habituel": 53.99,
-    "ecart": -3.0,
-    "ecart_pct": -5.6,
-    "part_moins_cher_pct": 95.0,
-    "deja_moins_cher": true,
-    "saisir": false
-   },
-   "min_mensuel": null
+   ]
   },
   {
    "id": "9781779509253",
@@ -2591,19 +2086,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/253/9781779509253.jpg",
    "url": "https://imusic.fr/music/9781779509253/peter-j-tomasi-2021-superman-by-peter-j-tomasi-and-patrick-gleason-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 69.99,
-   "variation": 2.0,
-   "variation_pct": 2.9,
-   "variation_depuis": "2026-11-28T10:19+00:00",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 70.49,
+   "variation": 0.5,
+   "variation_pct": 0.7,
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 65.49,
-   "max_12m": 69.99,
+   "max_12m": 70.49,
    "min_total": 65.49,
-   "max_total": 69.99,
+   "max_total": 70.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 19,
+   "releves": 20,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -2680,6 +2175,10 @@
     [
      "2026-11-28T10:19+00:00",
      69.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     70.49
     ]
    ],
    "a_saisir": false,
@@ -2690,6 +2189,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 70.49,
+     "precedent": 69.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-28T10:19+00:00",
      "prix": 69.99,
@@ -2844,23 +2351,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 77,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
     "position_pct": 100,
-    "rythme_jours": 5,
-    "amplitude_moyenne": 0.69,
-    "mouvements": 18
+    "rythme_jours": 4,
+    "amplitude_moyenne": 0.68,
+    "mouvements": 19
    },
    "affaire": {
     "prix_habituel": 66.49,
-    "ecart": -3.5,
-    "ecart_pct": -5.3,
-    "part_moins_cher_pct": 95.0,
+    "ecart": -4.0,
+    "ecart_pct": -6.0,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     65.49
+    ],
+    [
+     "2026-10",
+     65.49
+    ],
+    [
+     "2026-11",
+     66.49
+    ],
+    [
+     "2026-12",
+     69.99
+    ]
+   ]
   },
   {
    "id": "9781799502937",
@@ -2870,11 +2394,11 @@
    "image": "https://imusic.b-cdn.net/images/item/original/937/9781799502937.jpg",
    "url": "https://imusic.fr/music/9781799502937/gail-simone-2025-birds-of-prey-by-gail-simone-omnibus-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 69.99,
-   "variation": 2.0,
-   "variation_pct": 2.9,
-   "variation_depuis": "2026-11-28T10:19+00:00",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 70.49,
+   "variation": 0.5,
+   "variation_pct": 0.7,
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 63.99,
    "max_12m": 99.99,
    "min_total": 63.99,
@@ -2882,7 +2406,7 @@
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 27,
+   "releves": 28,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -2991,6 +2515,10 @@
     [
      "2026-11-28T10:19+00:00",
      69.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     70.49
     ]
    ],
    "a_saisir": false,
@@ -3001,6 +2529,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 70.49,
+     "precedent": 69.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-28T10:19+00:00",
      "prix": 69.99,
@@ -3219,23 +2755,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 65,
-    "position_pct": 17,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 70,
+    "position_pct": 18,
     "rythme_jours": 3,
-    "amplitude_moyenne": 3.12,
-    "mouvements": 26
+    "amplitude_moyenne": 3.02,
+    "mouvements": 27
    },
    "affaire": {
     "prix_habituel": 66.49,
-    "ecart": -3.5,
-    "ecart_pct": -5.3,
-    "part_moins_cher_pct": 80.1,
+    "ecart": -4.0,
+    "ecart_pct": -6.0,
+    "part_moins_cher_pct": 85.3,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     63.99
+    ],
+    [
+     "2026-10",
+     65.49
+    ],
+    [
+     "2026-11",
+     66.49
+    ],
+    [
+     "2026-12",
+     69.99
+    ]
+   ]
   },
   {
    "id": "9781799502029",
@@ -3245,19 +2798,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/029/9781799502029.jpg",
    "url": "https://imusic.fr/music/9781799502029/michael-conrad-2025-superman-by-phillip-kennedy-johnson-omnibus-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 69.99,
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 70.49,
    "variation": 0.5,
    "variation_pct": 0.7,
-   "variation_depuis": "2026-11-25T11:13+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 63.99,
-   "max_12m": 69.99,
+   "max_12m": 70.49,
    "min_total": 63.99,
-   "max_total": 69.99,
+   "max_total": 70.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 22,
+   "releves": 23,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -3346,6 +2899,10 @@
     [
      "2026-11-25T11:13+00:00",
      69.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     70.49
     ]
    ],
    "a_saisir": false,
@@ -3356,6 +2913,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 70.49,
+     "precedent": 69.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-25T11:13+00:00",
      "prix": 69.99,
@@ -3534,23 +3099,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 4,
-    "amplitude_moyenne": 0.62,
-    "mouvements": 21
+    "amplitude_moyenne": 0.61,
+    "mouvements": 22
    },
    "affaire": {
     "prix_habituel": 66.49,
-    "ecart": -3.5,
-    "ecart_pct": -5.3,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -4.0,
+    "ecart_pct": -6.0,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     63.99
+    ],
+    [
+     "2026-10",
+     65.49
+    ],
+    [
+     "2026-11",
+     66.49
+    ],
+    [
+     "2026-12",
+     69.99
+    ]
+   ]
   },
   {
    "id": "9781799501855",
@@ -3560,19 +3142,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/855/9781799501855.jpg",
    "url": "https://imusic.fr/music/9781799501855/dceased-omnibus-2025-dceased-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-02 - 2026-12-07",
-   "prix": 69.99,
+   "livraison": "Livraison prévue 2026-12-03 - 2026-12-08",
+   "prix": 70.49,
    "variation": 0.5,
    "variation_pct": 0.7,
-   "variation_depuis": "2026-11-25T11:13+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 64.49,
-   "max_12m": 69.99,
+   "max_12m": 70.49,
    "min_total": 64.49,
-   "max_total": 69.99,
+   "max_total": 70.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-12",
-   "releves": 21,
+   "releves": 22,
    "series": [
     [
      "2026-09-12T11:35+00:00",
@@ -3657,6 +3239,10 @@
     [
      "2026-11-25T11:13+00:00",
      69.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     70.49
     ]
    ],
    "a_saisir": false,
@@ -3671,6 +3257,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 70.49,
+     "precedent": 69.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-25T11:13+00:00",
      "prix": 69.99,
@@ -3849,23 +3443,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 79,
-    "jours_observes": 79,
-    "jours_moins_cher": 74,
+    "jours_suivi": 80,
+    "jours_observes": 80,
+    "jours_moins_cher": 80,
     "position_pct": 100,
     "rythme_jours": 4,
-    "amplitude_moyenne": 0.53,
-    "mouvements": 20
+    "amplitude_moyenne": 0.52,
+    "mouvements": 21
    },
    "affaire": {
     "prix_habituel": 66.49,
-    "ecart": -3.5,
-    "ecart_pct": -5.3,
-    "part_moins_cher_pct": 93.7,
+    "ecart": -4.0,
+    "ecart_pct": -6.0,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     64.49
+    ],
+    [
+     "2026-10",
+     65.49
+    ],
+    [
+     "2026-11",
+     66.49
+    ],
+    [
+     "2026-12",
+     69.99
+    ]
+   ]
   },
   {
    "id": "9781779525956",
@@ -3875,19 +3486,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/956/9781779525956.jpg",
    "url": "https://imusic.fr/music/9781779525956/gail-simone-2024-secret-six-by-gail-simone-omnibus-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 69.99,
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 70.49,
    "variation": 0.5,
    "variation_pct": 0.7,
-   "variation_depuis": "2026-11-25T11:13+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 63.99,
-   "max_12m": 69.99,
+   "max_12m": 70.49,
    "min_total": 63.99,
-   "max_total": 69.99,
+   "max_total": 70.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 24,
+   "releves": 25,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -3984,6 +3595,10 @@
     [
      "2026-11-25T11:13+00:00",
      69.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     70.49
     ]
    ],
    "a_saisir": false,
@@ -3994,6 +3609,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 70.49,
+     "precedent": 69.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-25T11:13+00:00",
      "prix": 69.99,
@@ -4188,23 +3811,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
     "position_pct": 100,
-    "rythme_jours": 4,
+    "rythme_jours": 3,
     "amplitude_moyenne": 0.52,
-    "mouvements": 23
+    "mouvements": 24
    },
    "affaire": {
     "prix_habituel": 66.49,
-    "ecart": -3.5,
-    "ecart_pct": -5.3,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -4.0,
+    "ecart_pct": -6.0,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     63.99
+    ],
+    [
+     "2026-10",
+     65.49
+    ],
+    [
+     "2026-11",
+     66.49
+    ],
+    [
+     "2026-12",
+     69.99
+    ]
+   ]
   },
   {
    "id": "9781401294762",
@@ -4214,19 +3854,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/762/9781401294762.jpg",
    "url": "https://imusic.fr/music/9781401294762/mike-carey-2019-lucifer-omnibus-volume-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 69.99,
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 70.49,
    "variation": 0.5,
    "variation_pct": 0.7,
-   "variation_depuis": "2026-11-29T10:18+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 65.49,
-   "max_12m": 69.99,
+   "max_12m": 70.49,
    "min_total": 65.49,
-   "max_total": 69.99,
+   "max_total": 70.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 18,
+   "releves": 19,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -4299,6 +3939,10 @@
     [
      "2026-11-29T10:18+00:00",
      69.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     70.49
     ]
    ],
    "a_saisir": false,
@@ -4317,6 +3961,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 70.49,
+     "precedent": 69.99,
+     "variation": 0.5,
+     "variation_pct": 0.7,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-29T10:18+00:00",
      "prix": 69.99,
@@ -4471,19 +4123,219 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 78,
-    "jours_moins_cher": 76,
+    "jours_suivi": 82,
+    "jours_observes": 79,
+    "jours_moins_cher": 79,
     "position_pct": 100,
     "rythme_jours": 5,
     "amplitude_moyenne": 0.53,
-    "mouvements": 16
+    "mouvements": 17
    },
    "affaire": {
     "prix_habituel": 66.49,
-    "ecart": -3.5,
-    "ecart_pct": -5.3,
-    "part_moins_cher_pct": 97.4,
+    "ecart": -4.0,
+    "ecart_pct": -6.0,
+    "part_moins_cher_pct": 100.0,
+    "deja_moins_cher": true,
+    "saisir": false
+   },
+   "min_mensuel": [
+    [
+     "2026-09",
+     65.49
+    ],
+    [
+     "2026-10",
+     65.49
+    ],
+    [
+     "2026-11",
+     66.49
+    ],
+    [
+     "2026-12",
+     69.99
+    ]
+   ]
+  },
+  {
+   "id": "9781799508205",
+   "titre": "The Swamp Thing by Ram V and Mike Perkins Omnibus",
+   "artiste": "Ram V.",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/205/9781799508205.jpg",
+   "url": "https://imusic.fr/music/9781799508205/ram-v-2026-the-swamp-thing-by-ram-v-and-mike-perkins-omnibus-livre-relie",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-11 - 2026-12-18",
+   "prix": 80.99,
+   "variation": 24.5,
+   "variation_pct": 43.4,
+   "variation_depuis": "2026-12-01T19:10+00:00",
+   "min_12m": 55.49,
+   "max_12m": 82.99,
+   "min_total": 55.49,
+   "max_total": 82.99,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-11-10",
+   "releves": 11,
+   "series": [
+    [
+     "2026-11-10T09:43+00:00",
+     82.99
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     55.49
+    ],
+    [
+     "2026-11-12T09:46+00:00",
+     55.99
+    ],
+    [
+     "2026-11-17T10:40+00:00",
+     56.49
+    ],
+    [
+     "2026-11-25T11:13+00:00",
+     56.99
+    ],
+    [
+     "2026-11-26T10:49+00:00",
+     57.49
+    ],
+    [
+     "2026-11-27T10:48+00:00",
+     56.99
+    ],
+    [
+     "2026-11-28T10:19+00:00",
+     80.49
+    ],
+    [
+     "2026-11-29T10:18+00:00",
+     56.99
+    ],
+    [
+     "2026-11-30T11:30+00:00",
+     56.49
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     80.99
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-11-10T09:43+00:00",
+     "disponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 80.99,
+     "precedent": 56.49,
+     "variation": 24.5,
+     "variation_pct": 43.4,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-30T11:30+00:00",
+     "prix": 56.49,
+     "precedent": 56.99,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-29T10:18+00:00",
+     "prix": 56.99,
+     "precedent": 80.49,
+     "variation": -23.5,
+     "variation_pct": -29.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-28T10:19+00:00",
+     "prix": 80.49,
+     "precedent": 56.99,
+     "variation": 23.5,
+     "variation_pct": 41.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-27T10:48+00:00",
+     "prix": 56.99,
+     "precedent": 57.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-26T10:49+00:00",
+     "prix": 57.49,
+     "precedent": 56.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-25T11:13+00:00",
+     "prix": 56.99,
+     "precedent": 56.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-17T10:40+00:00",
+     "prix": 56.49,
+     "precedent": 55.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-12T09:46+00:00",
+     "prix": 55.99,
+     "precedent": 55.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 55.49,
+     "precedent": 82.99,
+     "variation": -27.5,
+     "variation_pct": -33.1,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-10T09:43+00:00",
+     "prix": 82.99,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": 21,
+    "jours_observes": 21,
+    "jours_moins_cher": 20,
+    "position_pct": 93,
+    "rythme_jours": 2,
+    "amplitude_moyenne": 10.2,
+    "mouvements": 10
+   },
+   "affaire": {
+    "prix_habituel": 56.49,
+    "ecart": -24.5,
+    "ecart_pct": -43.4,
+    "part_moins_cher_pct": 95.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4497,19 +4349,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/999/9781779504999.jpg",
    "url": "https://imusic.fr/music/9781779504999/grant-morriso-2020-jla-by-grant-morrison-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 82.99,
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 83.49,
    "variation": 0.5,
    "variation_pct": 0.6,
-   "variation_depuis": "2026-11-25T11:13+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 77.49,
-   "max_12m": 82.99,
+   "max_12m": 83.49,
    "min_total": 77.49,
-   "max_total": 82.99,
+   "max_total": 83.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 20,
+   "releves": 21,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -4590,6 +4442,10 @@
     [
      "2026-11-25T11:13+00:00",
      82.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     83.49
     ]
    ],
    "a_saisir": false,
@@ -4600,6 +4456,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 83.49,
+     "precedent": 82.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-25T11:13+00:00",
      "prix": 82.99,
@@ -4762,314 +4626,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 4,
     "amplitude_moyenne": 0.55,
-    "mouvements": 19
+    "mouvements": 20
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -4.0,
-    "ecart_pct": -5.1,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -4.5,
+    "ecart_pct": -5.7,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
-  },
-  {
-   "id": "9781779506658",
-   "titre": "Batman: Detective Comics Omnibus",
-   "artiste": "James Tynion IV",
-   "media": "livre relié",
-   "image": "https://imusic.b-cdn.net/images/item/original/658/9781779506658.jpg",
-   "url": "https://imusic.fr/music/9781779506658/james-tynion-iv-2020-batman-detective-comics-omnibus-livre-relie",
-   "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 82.99,
-   "variation": 0.5,
-   "variation_pct": 0.6,
-   "variation_depuis": "2026-11-25T11:13+00:00",
-   "min_12m": 77.49,
-   "max_12m": 82.99,
-   "min_total": 77.49,
-   "max_total": 82.99,
-   "plus_bas_12m": false,
-   "plus_bas_total": false,
-   "suivi_depuis": "2026-09-10",
-   "releves": 20,
-   "series": [
+   "min_mensuel": [
     [
-     "2026-09-10T13:00+02:00",
+     "2026-09",
      77.49
     ],
     [
-     "2026-09-30T08:30+00:00",
+     "2026-10",
      77.99
     ],
     [
-     "2026-10-03T08:03+00:00",
-     78.49
-    ],
-    [
-     "2026-10-08T08:55+00:00",
+     "2026-11",
      78.99
     ],
     [
-     "2026-10-10T08:27+00:00",
-     78.49
-    ],
-    [
-     "2026-10-13T09:22+00:00",
-     78.99
-    ],
-    [
-     "2026-10-16T07:06+00:00",
-     78.49
-    ],
-    [
-     "2026-10-24T07:15+00:00",
-     78.99
-    ],
-    [
-     "2026-10-30T08:35+00:00",
-     79.49
-    ],
-    [
-     "2026-10-31T08:23+00:00",
-     78.99
-    ],
-    [
-     "2026-11-04T09:06+00:00",
-     79.49
-    ],
-    [
-     "2026-11-05T09:26+00:00",
-     78.99
-    ],
-    [
-     "2026-11-07T08:44+00:00",
-     79.49
-    ],
-    [
-     "2026-11-10T09:43+00:00",
-     78.99
-    ],
-    [
-     "2026-11-11T09:19+00:00",
-     80.49
-    ],
-    [
-     "2026-11-12T09:46+00:00",
-     80.99
-    ],
-    [
-     "2026-11-13T09:28+00:00",
-     81.49
-    ],
-    [
-     "2026-11-17T10:40+00:00",
-     81.99
-    ],
-    [
-     "2026-11-24T12:25+00:00",
-     82.49
-    ],
-    [
-     "2026-11-25T11:13+00:00",
+     "2026-12",
      82.99
     ]
-   ],
-   "a_saisir": false,
-   "statuts": [
-    [
-     "2026-09-10T13:00+02:00",
-     "disponible"
-    ]
-   ],
-   "journal": [
-    {
-     "date": "2026-11-25T11:13+00:00",
-     "prix": 82.99,
-     "precedent": 82.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-24T12:25+00:00",
-     "prix": 82.49,
-     "precedent": 81.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-17T10:40+00:00",
-     "prix": 81.99,
-     "precedent": 81.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-13T09:28+00:00",
-     "prix": 81.49,
-     "precedent": 80.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-12T09:46+00:00",
-     "prix": 80.99,
-     "precedent": 80.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-11T09:19+00:00",
-     "prix": 80.49,
-     "precedent": 78.99,
-     "variation": 1.5,
-     "variation_pct": 1.9,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-10T09:43+00:00",
-     "prix": 78.99,
-     "precedent": 79.49,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-07T08:44+00:00",
-     "prix": 79.49,
-     "precedent": 78.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-05T09:26+00:00",
-     "prix": 78.99,
-     "precedent": 79.49,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-11-04T09:06+00:00",
-     "prix": 79.49,
-     "precedent": 78.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-31T08:23+00:00",
-     "prix": 78.99,
-     "precedent": 79.49,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-30T08:35+00:00",
-     "prix": 79.49,
-     "precedent": 78.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-24T07:15+00:00",
-     "prix": 78.99,
-     "precedent": 78.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-16T07:06+00:00",
-     "prix": 78.49,
-     "precedent": 78.99,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-13T09:22+00:00",
-     "prix": 78.99,
-     "precedent": 78.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-10T08:27+00:00",
-     "prix": 78.49,
-     "precedent": 78.99,
-     "variation": -0.5,
-     "variation_pct": -0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-08T08:55+00:00",
-     "prix": 78.99,
-     "precedent": 78.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-10-03T08:03+00:00",
-     "prix": 78.49,
-     "precedent": 77.99,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-30T08:30+00:00",
-     "prix": 77.99,
-     "precedent": 77.49,
-     "variation": 0.5,
-     "variation_pct": 0.6,
-     "statut": "disponible"
-    },
-    {
-     "date": "2026-09-10T13:00+02:00",
-     "prix": 77.49,
-     "precedent": null,
-     "variation": null,
-     "variation_pct": null,
-     "statut": "disponible"
-    }
-   ],
-   "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
-    "position_pct": 100,
-    "rythme_jours": 4,
-    "amplitude_moyenne": 0.55,
-    "mouvements": 19
-   },
-   "affaire": {
-    "prix_habituel": 78.99,
-    "ecart": -4.0,
-    "ecart_pct": -5.1,
-    "part_moins_cher_pct": 93.8,
-    "deja_moins_cher": true,
-    "saisir": false
-   },
-   "min_mensuel": null
+   ]
   },
   {
    "id": "9781779517043",
@@ -5079,19 +4669,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/043/9781779517043.jpg",
    "url": "https://imusic.fr/music/9781779517043/peter-j-tomasi-2023-batman-robin-by-tomasi-and-gleason-omnibus-2022-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 82.99,
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 83.49,
    "variation": 0.5,
    "variation_pct": 0.6,
-   "variation_depuis": "2026-11-25T11:13+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 77.49,
-   "max_12m": 82.99,
+   "max_12m": 83.49,
    "min_total": 77.49,
-   "max_total": 82.99,
+   "max_total": 83.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 20,
+   "releves": 21,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -5172,6 +4762,10 @@
     [
      "2026-11-25T11:13+00:00",
      82.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     83.49
     ]
    ],
    "a_saisir": false,
@@ -5182,6 +4776,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 83.49,
+     "precedent": 82.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-25T11:13+00:00",
      "prix": 82.99,
@@ -5344,23 +4946,360 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 4,
     "amplitude_moyenne": 0.55,
-    "mouvements": 19
+    "mouvements": 20
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -4.0,
-    "ecart_pct": -5.1,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -4.5,
+    "ecart_pct": -5.7,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     77.49
+    ],
+    [
+     "2026-10",
+     77.99
+    ],
+    [
+     "2026-11",
+     78.99
+    ],
+    [
+     "2026-12",
+     82.99
+    ]
+   ]
+  },
+  {
+   "id": "9781779506658",
+   "titre": "Batman: Detective Comics Omnibus",
+   "artiste": "James Tynion IV",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/658/9781779506658.jpg",
+   "url": "https://imusic.fr/music/9781779506658/james-tynion-iv-2020-batman-detective-comics-omnibus-livre-relie",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 83.49,
+   "variation": 0.5,
+   "variation_pct": 0.6,
+   "variation_depuis": "2026-12-01T19:10+00:00",
+   "min_12m": 77.49,
+   "max_12m": 83.49,
+   "min_total": 77.49,
+   "max_total": 83.49,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-09-10",
+   "releves": 21,
+   "series": [
+    [
+     "2026-09-10T13:00+02:00",
+     77.49
+    ],
+    [
+     "2026-09-30T08:30+00:00",
+     77.99
+    ],
+    [
+     "2026-10-03T08:03+00:00",
+     78.49
+    ],
+    [
+     "2026-10-08T08:55+00:00",
+     78.99
+    ],
+    [
+     "2026-10-10T08:27+00:00",
+     78.49
+    ],
+    [
+     "2026-10-13T09:22+00:00",
+     78.99
+    ],
+    [
+     "2026-10-16T07:06+00:00",
+     78.49
+    ],
+    [
+     "2026-10-24T07:15+00:00",
+     78.99
+    ],
+    [
+     "2026-10-30T08:35+00:00",
+     79.49
+    ],
+    [
+     "2026-10-31T08:23+00:00",
+     78.99
+    ],
+    [
+     "2026-11-04T09:06+00:00",
+     79.49
+    ],
+    [
+     "2026-11-05T09:26+00:00",
+     78.99
+    ],
+    [
+     "2026-11-07T08:44+00:00",
+     79.49
+    ],
+    [
+     "2026-11-10T09:43+00:00",
+     78.99
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     80.49
+    ],
+    [
+     "2026-11-12T09:46+00:00",
+     80.99
+    ],
+    [
+     "2026-11-13T09:28+00:00",
+     81.49
+    ],
+    [
+     "2026-11-17T10:40+00:00",
+     81.99
+    ],
+    [
+     "2026-11-24T12:25+00:00",
+     82.49
+    ],
+    [
+     "2026-11-25T11:13+00:00",
+     82.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     83.49
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-09-10T13:00+02:00",
+     "disponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 83.49,
+     "precedent": 82.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-25T11:13+00:00",
+     "prix": 82.99,
+     "precedent": 82.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-24T12:25+00:00",
+     "prix": 82.49,
+     "precedent": 81.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-17T10:40+00:00",
+     "prix": 81.99,
+     "precedent": 81.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-13T09:28+00:00",
+     "prix": 81.49,
+     "precedent": 80.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-12T09:46+00:00",
+     "prix": 80.99,
+     "precedent": 80.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 80.49,
+     "precedent": 78.99,
+     "variation": 1.5,
+     "variation_pct": 1.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-10T09:43+00:00",
+     "prix": 78.99,
+     "precedent": 79.49,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-07T08:44+00:00",
+     "prix": 79.49,
+     "precedent": 78.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-05T09:26+00:00",
+     "prix": 78.99,
+     "precedent": 79.49,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-04T09:06+00:00",
+     "prix": 79.49,
+     "precedent": 78.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-31T08:23+00:00",
+     "prix": 78.99,
+     "precedent": 79.49,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-30T08:35+00:00",
+     "prix": 79.49,
+     "precedent": 78.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-24T07:15+00:00",
+     "prix": 78.99,
+     "precedent": 78.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-16T07:06+00:00",
+     "prix": 78.49,
+     "precedent": 78.99,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-13T09:22+00:00",
+     "prix": 78.99,
+     "precedent": 78.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-10T08:27+00:00",
+     "prix": 78.49,
+     "precedent": 78.99,
+     "variation": -0.5,
+     "variation_pct": -0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-08T08:55+00:00",
+     "prix": 78.99,
+     "precedent": 78.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-03T08:03+00:00",
+     "prix": 78.49,
+     "precedent": 77.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-30T08:30+00:00",
+     "prix": 77.99,
+     "precedent": 77.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-10T13:00+02:00",
+     "prix": 77.49,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
+    "position_pct": 100,
+    "rythme_jours": 4,
+    "amplitude_moyenne": 0.55,
+    "mouvements": 20
+   },
+   "affaire": {
+    "prix_habituel": 78.99,
+    "ecart": -4.5,
+    "ecart_pct": -5.7,
+    "part_moins_cher_pct": 100.0,
+    "deja_moins_cher": true,
+    "saisir": false
+   },
+   "min_mensuel": [
+    [
+     "2026-09",
+     77.49
+    ],
+    [
+     "2026-10",
+     77.99
+    ],
+    [
+     "2026-11",
+     78.99
+    ],
+    [
+     "2026-12",
+     82.99
+    ]
+   ]
   },
   {
    "id": "9781779524713",
@@ -5370,19 +5309,19 @@
    "image": "https://imusic.b-cdn.net/images/item/original/713/9781779524713.jpg",
    "url": "https://imusic.fr/music/9781779524713/geoff-johns-2024-absolute-superman-by-geoff-johns-gary-frank-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
-   "prix": 82.99,
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
+   "prix": 83.49,
    "variation": 0.5,
    "variation_pct": 0.6,
-   "variation_depuis": "2026-11-25T11:13+00:00",
+   "variation_depuis": "2026-12-01T19:10+00:00",
    "min_12m": 75.99,
-   "max_12m": 82.99,
+   "max_12m": 83.49,
    "min_total": 75.99,
-   "max_total": 82.99,
+   "max_total": 83.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 26,
+   "releves": 27,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -5487,6 +5426,10 @@
     [
      "2026-11-25T11:13+00:00",
      82.99
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     83.49
     ]
    ],
    "a_saisir": false,
@@ -5497,6 +5440,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": 83.49,
+     "precedent": 82.99,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-11-25T11:13+00:00",
      "prix": 82.99,
@@ -5707,23 +5658,40 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 81,
-    "jours_moins_cher": 76,
+    "jours_suivi": 82,
+    "jours_observes": 82,
+    "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 3,
     "amplitude_moyenne": 0.58,
-    "mouvements": 25
+    "mouvements": 26
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -4.0,
-    "ecart_pct": -5.1,
-    "part_moins_cher_pct": 93.8,
+    "ecart": -4.5,
+    "ecart_pct": -5.7,
+    "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     75.99
+    ],
+    [
+     "2026-10",
+     77.99
+    ],
+    [
+     "2026-11",
+     78.49
+    ],
+    [
+     "2026-12",
+     82.99
+    ]
+   ]
   },
   {
    "id": "9781302969837",
@@ -5733,7 +5701,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/837/9781302969837.jpg",
    "url": "https://imusic.fr/music/9781302969837/jim-starlin-2026-silver-surfer-the-infinity-gauntlet-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 112.99,
    "variation": 0.5,
    "variation_pct": 0.4,
@@ -5974,8 +5942,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 81,
-    "jours_observes": 68,
+    "jours_suivi": 82,
+    "jours_observes": 69,
     "jours_moins_cher": 52,
     "position_pct": 100,
     "rythme_jours": 7,
@@ -5986,11 +5954,28 @@
     "prix_habituel": 111.49,
     "ecart": -1.5,
     "ecart_pct": -1.3,
-    "part_moins_cher_pct": 76.4,
+    "part_moins_cher_pct": 75.0,
     "deja_moins_cher": true,
     "saisir": false
    },
-   "min_mensuel": null
+   "min_mensuel": [
+    [
+     "2026-09",
+     109.99
+    ],
+    [
+     "2026-10",
+     109.99
+    ],
+    [
+     "2026-11",
+     112.49
+    ],
+    [
+     "2026-12",
+     112.99
+    ]
+   ]
   },
   {
    "id": "Batman: Detective Comics by Ram V Omnibus",
@@ -6000,7 +5985,7 @@
    "image": "Économisez 14%",
    "url": "https://imusic.fr/page/wishlist/2c3a599d4000fa057640f5cc73d58781?sort=price&dir=asc&format=csv",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-14 - 2027-01-08",
+   "livraison": "Livraison prévue 2026-12-15 - 2027-01-08",
    "prix": 117.99,
    "variation": null,
    "variation_pct": null,
@@ -6047,6 +6032,544 @@
    },
    "affaire": null,
    "min_mensuel": null
+  },
+  {
+   "id": "9781632159038",
+   "titre": "Saga Book Two - Saga",
+   "artiste": "Brian K Vaughan",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/038/9781632159038.jpg",
+   "url": "https://imusic.fr/music/9781632159038/brian-k-vaughan-2017-saga-book-two-saga-livre-relie",
+   "statut": "indisponible",
+   "livraison": "Date de livraison prévue inconnue",
+   "prix": null,
+   "variation": null,
+   "variation_pct": null,
+   "variation_depuis": null,
+   "min_12m": 39.49,
+   "max_12m": 41.99,
+   "min_total": 39.49,
+   "max_total": 41.99,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-09-12",
+   "releves": 11,
+   "series": [
+    [
+     "2026-09-12T11:35+00:00",
+     39.49
+    ],
+    [
+     "2026-09-17T10:02+00:00",
+     39.99
+    ],
+    [
+     "2026-10-11T08:46+00:00",
+     41.49
+    ],
+    [
+     "2026-10-19T07:43+00:00",
+     41.99
+    ],
+    [
+     "2026-10-23T07:27+00:00",
+     40.99
+    ],
+    [
+     "2026-10-31T08:23+00:00",
+     40.49
+    ],
+    [
+     "2026-11-02T09:25+00:00",
+     40.99
+    ],
+    [
+     "2026-11-07T08:44+00:00",
+     40.49
+    ],
+    [
+     "2026-11-08T08:57+00:00",
+     40.99
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     41.99
+    ],
+    [
+     "2026-11-26T10:49+00:00",
+     41.49
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-09-10T13:00+02:00",
+     "indisponible"
+    ],
+    [
+     "2026-09-12T11:35+00:00",
+     "disponible"
+    ],
+    [
+     "2026-09-23T07:43+00:00",
+     "indisponible"
+    ],
+    [
+     "2026-10-11T08:46+00:00",
+     "disponible"
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     "indisponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": null,
+     "precedent": 41.49,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
+    },
+    {
+     "date": "2026-11-26T10:49+00:00",
+     "prix": 41.49,
+     "precedent": 41.99,
+     "variation": -0.5,
+     "variation_pct": -1.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 41.99,
+     "precedent": 40.99,
+     "variation": 1.0,
+     "variation_pct": 2.4,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-08T08:57+00:00",
+     "prix": 40.99,
+     "precedent": 40.49,
+     "variation": 0.5,
+     "variation_pct": 1.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-07T08:44+00:00",
+     "prix": 40.49,
+     "precedent": 40.99,
+     "variation": -0.5,
+     "variation_pct": -1.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-02T09:25+00:00",
+     "prix": 40.99,
+     "precedent": 40.49,
+     "variation": 0.5,
+     "variation_pct": 1.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-31T08:23+00:00",
+     "prix": 40.49,
+     "precedent": 40.99,
+     "variation": -0.5,
+     "variation_pct": -1.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-23T07:27+00:00",
+     "prix": 40.99,
+     "precedent": 41.99,
+     "variation": -1.0,
+     "variation_pct": -2.4,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-19T07:43+00:00",
+     "prix": 41.99,
+     "precedent": 41.49,
+     "variation": 0.5,
+     "variation_pct": 1.2,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-11T08:46+00:00",
+     "prix": 41.49,
+     "precedent": 39.99,
+     "variation": 1.5,
+     "variation_pct": 3.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-23T07:43+00:00",
+     "prix": null,
+     "precedent": 39.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
+    },
+    {
+     "date": "2026-09-17T10:02+00:00",
+     "prix": 39.99,
+     "precedent": 39.49,
+     "variation": 0.5,
+     "variation_pct": 1.3,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-12T11:35+00:00",
+     "prix": 39.49,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-10T13:00+02:00",
+     "prix": null,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": null,
+    "jours_observes": null,
+    "jours_moins_cher": null,
+    "position_pct": null,
+    "rythme_jours": null,
+    "amplitude_moyenne": null,
+    "mouvements": null
+   },
+   "affaire": null,
+   "min_mensuel": [
+    [
+     "2026-09",
+     39.49
+    ],
+    [
+     "2026-10",
+     40.49
+    ],
+    [
+     "2026-11",
+     40.49
+    ],
+    [
+     "2026-12",
+     41.49
+    ]
+   ]
+  },
+  {
+   "id": "9781506722443",
+   "titre": "Madman Library Edition Volume 1",
+   "artiste": "Michael Allred",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/443/9781506722443.jpg",
+   "url": "https://imusic.fr/music/9781506722443/michael-allred-2021-madman-library-edition-volume-1-livre-relie",
+   "statut": "indisponible",
+   "livraison": "Date de livraison prévue inconnue",
+   "prix": null,
+   "variation": null,
+   "variation_pct": null,
+   "variation_depuis": null,
+   "min_12m": 52.49,
+   "max_12m": 57.49,
+   "min_total": 52.49,
+   "max_total": 57.49,
+   "plus_bas_12m": false,
+   "plus_bas_total": false,
+   "suivi_depuis": "2026-09-10",
+   "releves": 18,
+   "series": [
+    [
+     "2026-09-10T13:00+02:00",
+     52.49
+    ],
+    [
+     "2026-09-18T09:48+00:00",
+     52.99
+    ],
+    [
+     "2026-09-24T07:34+00:00",
+     53.49
+    ],
+    [
+     "2026-10-03T08:03+00:00",
+     53.99
+    ],
+    [
+     "2026-10-08T08:55+00:00",
+     54.49
+    ],
+    [
+     "2026-10-09T08:59+00:00",
+     53.99
+    ],
+    [
+     "2026-10-13T09:22+00:00",
+     54.49
+    ],
+    [
+     "2026-10-14T07:34+00:00",
+     53.99
+    ],
+    [
+     "2026-10-28T08:25+00:00",
+     54.49
+    ],
+    [
+     "2026-11-09T09:44+00:00",
+     54.99
+    ],
+    [
+     "2026-11-10T09:43+00:00",
+     54.49
+    ],
+    [
+     "2026-11-11T09:19+00:00",
+     55.49
+    ],
+    [
+     "2026-11-12T09:46+00:00",
+     55.99
+    ],
+    [
+     "2026-11-17T10:40+00:00",
+     56.49
+    ],
+    [
+     "2026-11-25T11:13+00:00",
+     56.99
+    ],
+    [
+     "2026-11-26T10:49+00:00",
+     57.49
+    ],
+    [
+     "2026-11-27T10:48+00:00",
+     56.99
+    ],
+    [
+     "2026-11-29T10:18+00:00",
+     56.99
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-09-10T13:00+02:00",
+     "disponible"
+    ],
+    [
+     "2026-11-28T10:19+00:00",
+     "indisponible"
+    ],
+    [
+     "2026-11-29T10:18+00:00",
+     "disponible"
+    ],
+    [
+     "2026-12-01T19:10+00:00",
+     "indisponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-12-01T19:10+00:00",
+     "prix": null,
+     "precedent": 56.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
+    },
+    {
+     "date": "2026-11-29T10:18+00:00",
+     "prix": 56.99,
+     "precedent": 56.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-28T10:19+00:00",
+     "prix": null,
+     "precedent": 56.99,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "indisponible"
+    },
+    {
+     "date": "2026-11-27T10:48+00:00",
+     "prix": 56.99,
+     "precedent": 57.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-26T10:49+00:00",
+     "prix": 57.49,
+     "precedent": 56.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-25T11:13+00:00",
+     "prix": 56.99,
+     "precedent": 56.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-17T10:40+00:00",
+     "prix": 56.49,
+     "precedent": 55.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-12T09:46+00:00",
+     "prix": 55.99,
+     "precedent": 55.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-11T09:19+00:00",
+     "prix": 55.49,
+     "precedent": 54.49,
+     "variation": 1.0,
+     "variation_pct": 1.8,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-10T09:43+00:00",
+     "prix": 54.49,
+     "precedent": 54.99,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-11-09T09:44+00:00",
+     "prix": 54.99,
+     "precedent": 54.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-28T08:25+00:00",
+     "prix": 54.49,
+     "precedent": 53.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-14T07:34+00:00",
+     "prix": 53.99,
+     "precedent": 54.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-13T09:22+00:00",
+     "prix": 54.49,
+     "precedent": 53.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-09T08:59+00:00",
+     "prix": 53.99,
+     "precedent": 54.49,
+     "variation": -0.5,
+     "variation_pct": -0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-08T08:55+00:00",
+     "prix": 54.49,
+     "precedent": 53.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-10-03T08:03+00:00",
+     "prix": 53.99,
+     "precedent": 53.49,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-24T07:34+00:00",
+     "prix": 53.49,
+     "precedent": 52.99,
+     "variation": 0.5,
+     "variation_pct": 0.9,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-18T09:48+00:00",
+     "prix": 52.99,
+     "precedent": 52.49,
+     "variation": 0.5,
+     "variation_pct": 1.0,
+     "statut": "disponible"
+    },
+    {
+     "date": "2026-09-10T13:00+02:00",
+     "prix": 52.49,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": null,
+    "jours_observes": null,
+    "jours_moins_cher": null,
+    "position_pct": null,
+    "rythme_jours": null,
+    "amplitude_moyenne": null,
+    "mouvements": null
+   },
+   "affaire": null,
+   "min_mensuel": [
+    [
+     "2026-09",
+     52.49
+    ],
+    [
+     "2026-10",
+     53.49
+    ],
+    [
+     "2026-11",
+     54.49
+    ],
+    [
+     "2026-12",
+     56.99
+    ]
+   ]
   },
   {
    "id": "9781401245627",
