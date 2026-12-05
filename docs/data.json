@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-04T03:07:22+00:00",
- "verifie_le": "2026-12-04T03:07:22+00:00",
+ "genere_le": "2026-12-05T10:38:34+00:00",
+ "verifie_le": "2026-12-05T10:38:34+00:00",
  "alertes": [
   {
    "niveau": "avertissement",
@@ -125,8 +125,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 79,
     "position_pct": 20,
     "rythme_jours": 14,
@@ -137,7 +137,7 @@
     "prix_habituel": 13.99,
     "ecart": -0.5,
     "ecart_pct": -3.6,
-    "part_moins_cher_pct": 93.4,
+    "part_moins_cher_pct": 92.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -293,8 +293,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 77,
+    "jours_suivi": 86,
+    "jours_observes": 78,
     "jours_moins_cher": 37,
     "position_pct": 29,
     "rythme_jours": 14,
@@ -305,7 +305,7 @@
     "prix_habituel": 30.49,
     "ecart": 6.0,
     "ecart_pct": 19.7,
-    "part_moins_cher_pct": 48.0,
+    "part_moins_cher_pct": 47.2,
     "deja_moins_cher": true,
     "saisir": true
    },
@@ -601,8 +601,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 64,
+    "jours_suivi": 86,
+    "jours_observes": 65,
     "jours_moins_cher": 28,
     "position_pct": 42,
     "rythme_jours": 7,
@@ -613,7 +613,7 @@
     "prix_habituel": 34.99,
     "ecart": 2.5,
     "ecart_pct": 7.1,
-    "part_moins_cher_pct": 43.5,
+    "part_moins_cher_pct": 42.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -801,11 +801,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 65,
-    "jours_observes": 65,
+    "jours_suivi": 66,
+    "jours_observes": 66,
     "jours_moins_cher": 65,
     "position_pct": 100,
-    "rythme_jours": 6,
+    "rythme_jours": 7,
     "amplitude_moyenne": 0.55,
     "mouvements": 10
    },
@@ -813,7 +813,7 @@
     "prix_habituel": 29.99,
     "ecart": -2.5,
     "ecart_pct": -8.3,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -965,8 +965,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 50,
-    "jours_observes": 50,
+    "jours_suivi": 51,
+    "jours_observes": 51,
     "jours_moins_cher": 50,
     "position_pct": 100,
     "rythme_jours": 7,
@@ -977,7 +977,7 @@
     "prix_habituel": 29.99,
     "ecart": -2.5,
     "ecart_pct": -8.3,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 97.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1124,8 +1124,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 42,
-    "jours_observes": 42,
+    "jours_suivi": 43,
+    "jours_observes": 43,
     "jours_moins_cher": 23,
     "position_pct": 24,
     "rythme_jours": 5,
@@ -1136,7 +1136,7 @@
     "prix_habituel": 31.49,
     "ecart": -1.0,
     "ecart_pct": -3.2,
-    "part_moins_cher_pct": 54.4,
+    "part_moins_cher_pct": 52.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1251,8 +1251,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 17,
     "position_pct": 50,
     "rythme_jours": 17,
@@ -1263,7 +1263,7 @@
     "prix_habituel": 33.99,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 20.2,
+    "part_moins_cher_pct": 19.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1451,11 +1451,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 21,
     "position_pct": 40,
-    "rythme_jours": 8,
+    "rythme_jours": 9,
     "amplitude_moyenne": 0.6,
     "mouvements": 10
    },
@@ -1463,7 +1463,7 @@
     "prix_habituel": 40.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 24.7,
+    "part_moins_cher_pct": 24.3,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1707,8 +1707,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 83,
-    "jours_observes": 63,
+    "jours_suivi": 84,
+    "jours_observes": 65,
     "jours_moins_cher": 43,
     "position_pct": 100,
     "rythme_jours": 8,
@@ -1719,7 +1719,7 @@
     "prix_habituel": 41.49,
     "ecart": -0.5,
     "ecart_pct": -1.2,
-    "part_moins_cher_pct": 68.2,
+    "part_moins_cher_pct": 66.8,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1751,18 +1751,18 @@
    "url": "https://imusic.fr/music/9781401242381/warren-ellis-2014-the-planetary-omnibus-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
-   "prix": 58.99,
-   "variation": 1.5,
-   "variation_pct": 2.6,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 59.49,
+   "variation": 0.5,
+   "variation_pct": 0.8,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 52.99,
-   "max_12m": 58.99,
+   "max_12m": 59.49,
    "min_total": 52.99,
-   "max_total": 58.99,
+   "max_total": 59.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 22,
+   "releves": 23,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -1851,6 +1851,10 @@
     [
      "2026-12-04T03:07+00:00",
      58.99
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     59.49
     ]
    ],
    "a_saisir": false,
@@ -1861,6 +1865,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 59.49,
+     "precedent": 58.99,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 58.99,
@@ -2039,18 +2051,18 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
-    "jours_moins_cher": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
+    "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 4,
     "amplitude_moyenne": 0.57,
-    "mouvements": 21
+    "mouvements": 22
    },
    "affaire": {
     "prix_habituel": 53.99,
-    "ecart": -5.0,
-    "ecart_pct": -9.3,
+    "ecart": -5.5,
+    "ecart_pct": -10.2,
     "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
@@ -2083,18 +2095,18 @@
    "url": "https://imusic.fr/music/9781779506955/alan-moore-2020-absolute-swamp-thing-by-alan-moore-volume-1-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
-   "prix": 58.99,
-   "variation": 1.5,
-   "variation_pct": 2.6,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 59.49,
+   "variation": 0.5,
+   "variation_pct": 0.8,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 52.49,
-   "max_12m": 58.99,
+   "max_12m": 59.49,
    "min_total": 52.49,
-   "max_total": 58.99,
+   "max_total": 59.49,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 25,
+   "releves": 26,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -2195,6 +2207,10 @@
     [
      "2026-12-04T03:07+00:00",
      58.99
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     59.49
     ]
    ],
    "a_saisir": false,
@@ -2205,6 +2221,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 59.49,
+     "precedent": 58.99,
+     "variation": 0.5,
+     "variation_pct": 0.8,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 58.99,
@@ -2407,18 +2431,18 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
-    "jours_moins_cher": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
+    "jours_moins_cher": 86,
     "position_pct": 100,
-    "rythme_jours": 4,
+    "rythme_jours": 3,
     "amplitude_moyenne": 0.56,
-    "mouvements": 24
+    "mouvements": 25
    },
    "affaire": {
     "prix_habituel": 53.99,
-    "ecart": -5.0,
-    "ecart_pct": -9.3,
+    "ecart": -5.5,
+    "ecart_pct": -10.2,
     "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
@@ -2727,8 +2751,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -2739,7 +2763,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3143,8 +3167,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 73,
     "position_pct": 24,
     "rythme_jours": 3,
@@ -3155,7 +3179,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 85.7,
+    "part_moins_cher_pct": 84.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3499,8 +3523,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -3511,7 +3535,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3542,7 +3566,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/855/9781799501855.jpg",
    "url": "https://imusic.fr/music/9781799501855/dceased-omnibus-2025-dceased-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-08 - 2026-12-11",
+   "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -3855,8 +3879,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 83,
-    "jours_observes": 83,
+    "jours_suivi": 84,
+    "jours_observes": 84,
     "jours_moins_cher": 83,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -3867,7 +3891,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4235,8 +4259,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -4247,7 +4271,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4559,8 +4583,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 82,
+    "jours_suivi": 86,
+    "jours_observes": 83,
     "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -4571,7 +4595,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 100.0,
+    "part_moins_cher_pct": 98.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4603,10 +4627,10 @@
    "url": "https://imusic.fr/music/9781799508205/ram-v-2026-the-swamp-thing-by-ram-v-and-mike-perkins-omnibus-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-16 - 2026-12-23",
-   "prix": 80.99,
-   "variation": 23.5,
-   "variation_pct": 40.9,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 82.99,
+   "variation": 2.0,
+   "variation_pct": 2.5,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 55.49,
    "max_12m": 82.99,
    "min_total": 55.49,
@@ -4614,7 +4638,7 @@
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-11-10",
-   "releves": 13,
+   "releves": 14,
    "series": [
     [
      "2026-11-10T09:43+00:00",
@@ -4667,6 +4691,10 @@
     [
      "2026-12-04T03:07+00:00",
      80.99
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     82.99
     ]
    ],
    "a_saisir": false,
@@ -4677,6 +4705,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 82.99,
+     "precedent": 80.99,
+     "variation": 2.0,
+     "variation_pct": 2.5,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 80.99,
@@ -4783,19 +4819,19 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 24,
-    "jours_observes": 24,
-    "jours_moins_cher": 22,
-    "position_pct": 93,
+    "jours_suivi": 25,
+    "jours_observes": 25,
+    "jours_moins_cher": 24,
+    "position_pct": 100,
     "rythme_jours": 2,
-    "amplitude_moyenne": 12.42,
-    "mouvements": 12
+    "amplitude_moyenne": 11.62,
+    "mouvements": 13
    },
    "affaire": {
     "prix_habituel": 56.49,
-    "ecart": -24.5,
-    "ecart_pct": -43.4,
-    "part_moins_cher_pct": 90.7,
+    "ecart": -26.5,
+    "ecart_pct": -46.9,
+    "part_moins_cher_pct": 96.1,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4810,18 +4846,18 @@
    "url": "https://imusic.fr/music/9781779504999/grant-morriso-2020-jla-by-grant-morrison-omnibus-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
-   "prix": 85.49,
-   "variation": 2.0,
-   "variation_pct": 2.4,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 85.99,
+   "variation": 0.5,
+   "variation_pct": 0.6,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 77.49,
-   "max_12m": 85.49,
+   "max_12m": 85.99,
    "min_total": 77.49,
-   "max_total": 85.49,
+   "max_total": 85.99,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 22,
+   "releves": 23,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -4910,6 +4946,10 @@
     [
      "2026-12-04T03:07+00:00",
      85.49
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     85.99
     ]
    ],
    "a_saisir": false,
@@ -4920,6 +4960,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 85.99,
+     "precedent": 85.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 85.49,
@@ -5098,18 +5146,18 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
-    "jours_moins_cher": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
+    "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 4,
-    "amplitude_moyenne": 0.62,
-    "mouvements": 21
+    "amplitude_moyenne": 0.61,
+    "mouvements": 22
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -6.5,
-    "ecart_pct": -8.2,
+    "ecart": -7.0,
+    "ecart_pct": -8.9,
     "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
@@ -5142,18 +5190,18 @@
    "url": "https://imusic.fr/music/9781779517043/peter-j-tomasi-2023-batman-robin-by-tomasi-and-gleason-omnibus-2022-edition-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
-   "prix": 85.49,
-   "variation": 2.0,
-   "variation_pct": 2.4,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 85.99,
+   "variation": 0.5,
+   "variation_pct": 0.6,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 77.49,
-   "max_12m": 85.49,
+   "max_12m": 85.99,
    "min_total": 77.49,
-   "max_total": 85.49,
+   "max_total": 85.99,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 22,
+   "releves": 23,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -5242,6 +5290,10 @@
     [
      "2026-12-04T03:07+00:00",
      85.49
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     85.99
     ]
    ],
    "a_saisir": false,
@@ -5252,6 +5304,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 85.99,
+     "precedent": 85.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 85.49,
@@ -5430,18 +5490,18 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
-    "jours_moins_cher": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
+    "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 4,
-    "amplitude_moyenne": 0.62,
-    "mouvements": 21
+    "amplitude_moyenne": 0.61,
+    "mouvements": 22
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -6.5,
-    "ecart_pct": -8.2,
+    "ecart": -7.0,
+    "ecart_pct": -8.9,
     "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
@@ -5474,18 +5534,18 @@
    "url": "https://imusic.fr/music/9781779506658/james-tynion-iv-2020-batman-detective-comics-omnibus-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
-   "prix": 85.49,
-   "variation": 2.0,
-   "variation_pct": 2.4,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 85.99,
+   "variation": 0.5,
+   "variation_pct": 0.6,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 77.49,
-   "max_12m": 85.49,
+   "max_12m": 85.99,
    "min_total": 77.49,
-   "max_total": 85.49,
+   "max_total": 85.99,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 22,
+   "releves": 23,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -5574,6 +5634,10 @@
     [
      "2026-12-04T03:07+00:00",
      85.49
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     85.99
     ]
    ],
    "a_saisir": false,
@@ -5584,6 +5648,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 85.99,
+     "precedent": 85.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 85.49,
@@ -5762,18 +5834,18 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
-    "jours_moins_cher": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
+    "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 4,
-    "amplitude_moyenne": 0.62,
-    "mouvements": 21
+    "amplitude_moyenne": 0.61,
+    "mouvements": 22
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -6.5,
-    "ecart_pct": -8.2,
+    "ecart": -7.0,
+    "ecart_pct": -8.9,
     "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
@@ -5806,18 +5878,18 @@
    "url": "https://imusic.fr/music/9781779524713/geoff-johns-2024-absolute-superman-by-geoff-johns-gary-frank-livre-relie",
    "statut": "disponible",
    "livraison": "Livraison prévue 2026-12-18 - 2027-01-12",
-   "prix": 85.49,
-   "variation": 2.0,
-   "variation_pct": 2.4,
-   "variation_depuis": "2026-12-04T03:07+00:00",
+   "prix": 85.99,
+   "variation": 0.5,
+   "variation_pct": 0.6,
+   "variation_depuis": "2026-12-05T10:38+00:00",
    "min_12m": 75.99,
-   "max_12m": 85.49,
+   "max_12m": 85.99,
    "min_total": 75.99,
-   "max_total": 85.49,
+   "max_total": 85.99,
    "plus_bas_12m": false,
    "plus_bas_total": false,
    "suivi_depuis": "2026-09-10",
-   "releves": 28,
+   "releves": 29,
    "series": [
     [
      "2026-09-10T13:00+02:00",
@@ -5930,6 +6002,10 @@
     [
      "2026-12-04T03:07+00:00",
      85.49
+    ],
+    [
+     "2026-12-05T10:38+00:00",
+     85.99
     ]
    ],
    "a_saisir": false,
@@ -5940,6 +6016,14 @@
     ]
    ],
    "journal": [
+    {
+     "date": "2026-12-05T10:38+00:00",
+     "prix": 85.99,
+     "precedent": 85.49,
+     "variation": 0.5,
+     "variation_pct": 0.6,
+     "statut": "disponible"
+    },
     {
      "date": "2026-12-04T03:07+00:00",
      "prix": 85.49,
@@ -6166,18 +6250,18 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 85,
-    "jours_moins_cher": 85,
+    "jours_suivi": 86,
+    "jours_observes": 86,
+    "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 3,
-    "amplitude_moyenne": 0.63,
-    "mouvements": 27
+    "amplitude_moyenne": 0.62,
+    "mouvements": 28
    },
    "affaire": {
     "prix_habituel": 78.99,
-    "ecart": -6.5,
-    "ecart_pct": -8.2,
+    "ecart": -7.0,
+    "ecart_pct": -8.9,
     "part_moins_cher_pct": 100.0,
     "deja_moins_cher": true,
     "saisir": false
@@ -6450,8 +6534,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 85,
-    "jours_observes": 72,
+    "jours_suivi": 86,
+    "jours_observes": 73,
     "jours_moins_cher": 52,
     "position_pct": 100,
     "rythme_jours": 8,
@@ -6462,7 +6546,7 @@
     "prix_habituel": 111.49,
     "ecart": -1.5,
     "ecart_pct": -1.3,
-    "part_moins_cher_pct": 72.5,
+    "part_moins_cher_pct": 71.2,
     "deja_moins_cher": true,
     "saisir": false
    },
