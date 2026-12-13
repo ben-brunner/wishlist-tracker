@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-12T16:51:03+00:00",
- "verifie_le": "2026-12-12T16:51:03+00:00",
+ "genere_le": "2026-12-13T15:55:36+00:00",
+ "verifie_le": "2026-12-13T15:55:36+00:00",
  "alertes": [],
  "articles": [
   {
@@ -120,8 +120,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 79,
     "position_pct": 20,
     "rythme_jours": 16,
@@ -132,7 +132,7 @@
     "prix_habituel": 13.99,
     "ecart": -0.5,
     "ecart_pct": -3.6,
-    "part_moins_cher_pct": 84.8,
+    "part_moins_cher_pct": 83.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -288,8 +288,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 85,
+    "jours_suivi": 94,
+    "jours_observes": 86,
     "jours_moins_cher": 37,
     "position_pct": 29,
     "rythme_jours": 16,
@@ -300,7 +300,7 @@
     "prix_habituel": 24.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 43.2,
+    "part_moins_cher_pct": 42.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -596,8 +596,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 72,
+    "jours_suivi": 94,
+    "jours_observes": 73,
     "jours_moins_cher": 28,
     "position_pct": 42,
     "rythme_jours": 7,
@@ -608,7 +608,7 @@
     "prix_habituel": 32.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 38.4,
+    "part_moins_cher_pct": 37.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -796,8 +796,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 73,
-    "jours_observes": 73,
+    "jours_suivi": 74,
+    "jours_observes": 74,
     "jours_moins_cher": 65,
     "position_pct": 100,
     "rythme_jours": 7,
@@ -808,7 +808,7 @@
     "prix_habituel": 29.99,
     "ecart": -2.5,
     "ecart_pct": -8.3,
-    "part_moins_cher_pct": 88.3,
+    "part_moins_cher_pct": 87.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -960,8 +960,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 58,
-    "jours_observes": 58,
+    "jours_suivi": 59,
+    "jours_observes": 59,
     "jours_moins_cher": 50,
     "position_pct": 100,
     "rythme_jours": 8,
@@ -972,7 +972,7 @@
     "prix_habituel": 30.49,
     "ecart": -2.0,
     "ecart_pct": -6.6,
-    "part_moins_cher_pct": 85.3,
+    "part_moins_cher_pct": 83.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1087,8 +1087,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 17,
     "position_pct": 50,
     "rythme_jours": 19,
@@ -1099,7 +1099,7 @@
     "prix_habituel": 33.99,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 18.4,
+    "part_moins_cher_pct": 18.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1287,8 +1287,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 21,
     "position_pct": 40,
     "rythme_jours": 9,
@@ -1299,7 +1299,7 @@
     "prix_habituel": 40.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 22.4,
+    "part_moins_cher_pct": 22.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1543,8 +1543,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 91,
-    "jours_observes": 72,
+    "jours_suivi": 92,
+    "jours_observes": 73,
     "jours_moins_cher": 43,
     "position_pct": 100,
     "rythme_jours": 8,
@@ -1555,7 +1555,7 @@
     "prix_habituel": 41.49,
     "ecart": -0.5,
     "ecart_pct": -1.2,
-    "part_moins_cher_pct": 60.1,
+    "part_moins_cher_pct": 59.3,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1731,8 +1731,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 50,
-    "jours_observes": 50,
+    "jours_suivi": 51,
+    "jours_observes": 51,
     "jours_moins_cher": 45,
     "position_pct": 100,
     "rythme_jours": 6,
@@ -1743,7 +1743,7 @@
     "prix_habituel": 32.49,
     "ecart": -9.5,
     "ecart_pct": -29.2,
-    "part_moins_cher_pct": 90.0,
+    "part_moins_cher_pct": 88.3,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2118,8 +2118,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -2130,7 +2130,7 @@
     "prix_habituel": 53.99,
     "ecart": -5.5,
     "ecart_pct": -10.2,
-    "part_moins_cher_pct": 96.7,
+    "part_moins_cher_pct": 95.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2558,8 +2558,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -2570,7 +2570,7 @@
     "prix_habituel": 53.99,
     "ecart": -5.5,
     "ecart_pct": -10.2,
-    "part_moins_cher_pct": 96.7,
+    "part_moins_cher_pct": 95.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2954,8 +2954,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 87,
+    "jours_suivi": 94,
+    "jours_observes": 88,
     "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -2966,7 +2966,7 @@
     "prix_habituel": 53.99,
     "ecart": -5.5,
     "ecart_pct": -10.2,
-    "part_moins_cher_pct": 98.8,
+    "part_moins_cher_pct": 97.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3238,8 +3238,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 32,
-    "jours_observes": 32,
+    "jours_suivi": 33,
+    "jours_observes": 33,
     "jours_moins_cher": 24,
     "position_pct": 15,
     "rythme_jours": 2,
@@ -3250,7 +3250,7 @@
     "prix_habituel": 56.99,
     "ecart": -2.5,
     "ecart_pct": -4.4,
-    "part_moins_cher_pct": 73.1,
+    "part_moins_cher_pct": 71.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3541,8 +3541,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -3553,7 +3553,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 90.8,
+    "part_moins_cher_pct": 89.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3957,8 +3957,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 73,
     "position_pct": 24,
     "rythme_jours": 3,
@@ -3969,7 +3969,7 @@
     "prix_habituel": 66.99,
     "ecart": -5.5,
     "ecart_pct": -8.2,
-    "part_moins_cher_pct": 77.8,
+    "part_moins_cher_pct": 77.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4313,8 +4313,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -4325,7 +4325,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 90.8,
+    "part_moins_cher_pct": 89.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4669,8 +4669,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 91,
-    "jours_observes": 91,
+    "jours_suivi": 92,
+    "jours_observes": 92,
     "jours_moins_cher": 83,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -4681,7 +4681,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 90.6,
+    "part_moins_cher_pct": 89.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5049,8 +5049,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -5061,7 +5061,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 90.8,
+    "part_moins_cher_pct": 89.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5373,8 +5373,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 90,
+    "jours_suivi": 94,
+    "jours_observes": 91,
     "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -5385,7 +5385,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 90.5,
+    "part_moins_cher_pct": 89.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5741,8 +5741,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -5753,7 +5753,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 96.7,
+    "part_moins_cher_pct": 95.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -6109,8 +6109,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -6121,7 +6121,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 96.7,
+    "part_moins_cher_pct": 95.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -6477,8 +6477,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -6489,7 +6489,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 96.7,
+    "part_moins_cher_pct": 95.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -6917,8 +6917,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 93,
+    "jours_suivi": 94,
+    "jours_observes": 94,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -6929,7 +6929,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 96.7,
+    "part_moins_cher_pct": 95.7,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -7281,11 +7281,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 93,
-    "jours_observes": 80,
+    "jours_suivi": 94,
+    "jours_observes": 81,
     "jours_moins_cher": 52,
     "position_pct": 100,
-    "rythme_jours": 8,
+    "rythme_jours": 9,
     "amplitude_moyenne": 0.5,
     "mouvements": 11
    },
@@ -7293,7 +7293,7 @@
     "prix_habituel": 111.99,
     "ecart": -1.0,
     "ecart_pct": -0.9,
-    "part_moins_cher_pct": 64.8,
+    "part_moins_cher_pct": 64.0,
     "deja_moins_cher": true,
     "saisir": false
    },
