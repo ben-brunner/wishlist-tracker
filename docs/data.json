@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-13T15:55:36+00:00",
- "verifie_le": "2026-12-13T15:55:36+00:00",
+ "genere_le": "2026-12-14T17:19:45+00:00",
+ "verifie_le": "2026-12-14T17:19:45+00:00",
  "alertes": [],
  "articles": [
   {
@@ -11,7 +11,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/052/9781401294052.jpg",
    "url": "https://imusic.fr/music/9781401294052/alan-moore-2019-batman-the-killing-joke-deluxe-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-23 - 2027-01-01",
+   "livraison": "Livraison prévue 2026-12-24 - 2027-01-01",
    "prix": 14.49,
    "variation": 0.5,
    "variation_pct": 3.6,
@@ -120,8 +120,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 79,
     "position_pct": 20,
     "rythme_jours": 16,
@@ -132,7 +132,7 @@
     "prix_habituel": 13.99,
     "ecart": -0.5,
     "ecart_pct": -3.6,
-    "part_moins_cher_pct": 83.9,
+    "part_moins_cher_pct": 83.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -163,7 +163,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/441/9781779513441.jpg",
    "url": "https://imusic.fr/music/9781779513441/grant-morrison-2022-all-star-superman-the-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 24.49,
    "variation": 1.0,
    "variation_pct": 4.3,
@@ -288,8 +288,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 86,
+    "jours_suivi": 95,
+    "jours_observes": 87,
     "jours_moins_cher": 37,
     "position_pct": 29,
     "rythme_jours": 16,
@@ -300,7 +300,7 @@
     "prix_habituel": 24.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 42.7,
+    "part_moins_cher_pct": 42.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -331,7 +331,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/648/9781684157648.jpg",
    "url": "https://imusic.fr/music/9781684157648/james-tynion-iv-2021-something-is-killing-the-children-book-one-deluxe-edition-something-is-killing-the-children-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 32.49,
    "variation": 1.0,
    "variation_pct": 3.2,
@@ -596,8 +596,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 73,
+    "jours_suivi": 95,
+    "jours_observes": 74,
     "jours_moins_cher": 28,
     "position_pct": 42,
     "rythme_jours": 7,
@@ -608,7 +608,7 @@
     "prix_habituel": 32.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 37.9,
+    "part_moins_cher_pct": 37.3,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -639,7 +639,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/360/9781799500360.jpg",
    "url": "https://imusic.fr/music/9781799500360/n-k-jemisin-2025-far-sector-the-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 32.49,
    "variation": 1.0,
    "variation_pct": 3.2,
@@ -796,11 +796,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 74,
-    "jours_observes": 74,
+    "jours_suivi": 75,
+    "jours_observes": 75,
     "jours_moins_cher": 65,
     "position_pct": 100,
-    "rythme_jours": 7,
+    "rythme_jours": 8,
     "amplitude_moyenne": 0.55,
     "mouvements": 10
    },
@@ -808,7 +808,7 @@
     "prix_habituel": 29.99,
     "ecart": -2.5,
     "ecart_pct": -8.3,
-    "part_moins_cher_pct": 87.2,
+    "part_moins_cher_pct": 85.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -839,7 +839,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/219/9781799509219.jpg",
    "url": "https://imusic.fr/music/9781799509219/g-willow-wilson-2026-poison-ivy-deluxe-edition-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 32.49,
    "variation": 1.0,
    "variation_pct": 3.2,
@@ -960,19 +960,19 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 59,
-    "jours_observes": 59,
+    "jours_suivi": 60,
+    "jours_observes": 60,
     "jours_moins_cher": 50,
     "position_pct": 100,
-    "rythme_jours": 8,
+    "rythme_jours": 9,
     "amplitude_moyenne": 0.57,
     "mouvements": 7
    },
    "affaire": {
-    "prix_habituel": 30.49,
-    "ecart": -2.0,
-    "ecart_pct": -6.6,
-    "part_moins_cher_pct": 83.9,
+    "prix_habituel": 30.99,
+    "ecart": -1.5,
+    "ecart_pct": -4.8,
+    "part_moins_cher_pct": 82.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -986,7 +986,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/032/9781799513032.jpg",
    "url": "https://imusic.fr/music/9781799513032/mark-waid-2026-kingdom-come-30th-anniversary-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 33.99,
    "variation": -0.5,
    "variation_pct": -1.4,
@@ -1087,8 +1087,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 17,
     "position_pct": 50,
     "rythme_jours": 19,
@@ -1099,7 +1099,7 @@
     "prix_habituel": 33.99,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 18.2,
+    "part_moins_cher_pct": 18.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1130,7 +1130,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/199/9781799508199.jpg",
    "url": "https://imusic.fr/music/9781799508199/mark-waid-2026-batman-superman-world-s-finest-deluxe-edition-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 40.49,
    "variation": -0.5,
    "variation_pct": -1.2,
@@ -1287,11 +1287,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 21,
     "position_pct": 40,
-    "rythme_jours": 9,
+    "rythme_jours": 10,
     "amplitude_moyenne": 0.6,
     "mouvements": 10
    },
@@ -1299,7 +1299,7 @@
     "prix_habituel": 40.49,
     "ecart": 0.0,
     "ecart_pct": 0.0,
-    "part_moins_cher_pct": 22.2,
+    "part_moins_cher_pct": 22.0,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1330,7 +1330,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/038/9781632159038.jpg",
    "url": "https://imusic.fr/music/9781632159038/brian-k-vaughan-2017-saga-book-two-saga-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-23 - 2027-01-01",
+   "livraison": "Livraison prévue 2026-12-24 - 2027-01-01",
    "prix": 41.99,
    "variation": 0.5,
    "variation_pct": 1.2,
@@ -1543,8 +1543,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 92,
-    "jours_observes": 73,
+    "jours_suivi": 93,
+    "jours_observes": 74,
     "jours_moins_cher": 43,
     "position_pct": 100,
     "rythme_jours": 8,
@@ -1555,7 +1555,7 @@
     "prix_habituel": 41.49,
     "ecart": -0.5,
     "ecart_pct": -1.2,
-    "part_moins_cher_pct": 59.3,
+    "part_moins_cher_pct": 58.4,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1586,7 +1586,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/224/9781799503224.jpg",
    "url": "https://imusic.fr/music/9781799503224/tom-king-2025-the-human-target-by-tom-king-and-greg-smallwood-the-deluxe-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-23 - 2027-01-01",
+   "livraison": "Livraison prévue 2026-12-24 - 2027-01-01",
    "prix": 41.99,
    "variation": 9.5,
    "variation_pct": 29.2,
@@ -1731,8 +1731,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 51,
-    "jours_observes": 51,
+    "jours_suivi": 52,
+    "jours_observes": 52,
     "jours_moins_cher": 45,
     "position_pct": 100,
     "rythme_jours": 6,
@@ -1743,7 +1743,7 @@
     "prix_habituel": 32.49,
     "ecart": -9.5,
     "ecart_pct": -29.2,
-    "part_moins_cher_pct": 88.3,
+    "part_moins_cher_pct": 86.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -1757,7 +1757,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/381/9781401242381.jpg",
    "url": "https://imusic.fr/music/9781401242381/warren-ellis-2014-the-planetary-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 59.49,
    "variation": 0.5,
    "variation_pct": 0.8,
@@ -2118,11 +2118,11 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 90,
     "position_pct": 100,
-    "rythme_jours": 3,
+    "rythme_jours": 4,
     "amplitude_moyenne": 0.87,
     "mouvements": 27
    },
@@ -2130,7 +2130,7 @@
     "prix_habituel": 53.99,
     "ecart": -5.5,
     "ecart_pct": -10.2,
-    "part_moins_cher_pct": 95.7,
+    "part_moins_cher_pct": 94.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2161,7 +2161,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/955/9781779506955.jpg",
    "url": "https://imusic.fr/music/9781779506955/alan-moore-2020-absolute-swamp-thing-by-alan-moore-volume-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 59.49,
    "variation": 0.5,
    "variation_pct": 0.8,
@@ -2558,8 +2558,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -2570,7 +2570,7 @@
     "prix_habituel": 53.99,
     "ecart": -5.5,
     "ecart_pct": -10.2,
-    "part_moins_cher_pct": 95.7,
+    "part_moins_cher_pct": 94.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2601,7 +2601,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/443/9781506722443.jpg",
    "url": "https://imusic.fr/music/9781506722443/michael-allred-2021-madman-library-edition-volume-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 59.49,
    "variation": 0.5,
    "variation_pct": 0.8,
@@ -2954,8 +2954,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 88,
+    "jours_suivi": 95,
+    "jours_observes": 89,
     "jours_moins_cher": 86,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -2966,7 +2966,7 @@
     "prix_habituel": 53.99,
     "ecart": -5.5,
     "ecart_pct": -10.2,
-    "part_moins_cher_pct": 97.7,
+    "part_moins_cher_pct": 96.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -2997,7 +2997,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/205/9781799508205.jpg",
    "url": "https://imusic.fr/music/9781799508205/ram-v-2026-the-swamp-thing-by-ram-v-and-mike-perkins-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 59.49,
    "variation": 0.5,
    "variation_pct": 0.8,
@@ -3238,8 +3238,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 33,
-    "jours_observes": 33,
+    "jours_suivi": 34,
+    "jours_observes": 34,
     "jours_moins_cher": 24,
     "position_pct": 15,
     "rythme_jours": 2,
@@ -3250,7 +3250,7 @@
     "prix_habituel": 56.99,
     "ecart": -2.5,
     "ecart_pct": -4.4,
-    "part_moins_cher_pct": 71.0,
+    "part_moins_cher_pct": 68.8,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3264,7 +3264,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/253/9781779509253.jpg",
    "url": "https://imusic.fr/music/9781779509253/peter-j-tomasi-2021-superman-by-peter-j-tomasi-and-patrick-gleason-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -3541,8 +3541,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -3553,7 +3553,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 89.9,
+    "part_moins_cher_pct": 88.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -3584,7 +3584,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/937/9781799502937.jpg",
    "url": "https://imusic.fr/music/9781799502937/gail-simone-2025-birds-of-prey-by-gail-simone-omnibus-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -3957,8 +3957,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 73,
     "position_pct": 24,
     "rythme_jours": 3,
@@ -3969,7 +3969,7 @@
     "prix_habituel": 66.99,
     "ecart": -5.5,
     "ecart_pct": -8.2,
-    "part_moins_cher_pct": 77.0,
+    "part_moins_cher_pct": 76.2,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4000,7 +4000,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/029/9781799502029.jpg",
    "url": "https://imusic.fr/music/9781799502029/michael-conrad-2025-superman-by-phillip-kennedy-johnson-omnibus-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -4313,8 +4313,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -4325,7 +4325,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 89.9,
+    "part_moins_cher_pct": 88.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4356,7 +4356,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/855/9781799501855.jpg",
    "url": "https://imusic.fr/music/9781799501855/dceased-omnibus-2025-dceased-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -4669,8 +4669,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 92,
-    "jours_observes": 92,
+    "jours_suivi": 93,
+    "jours_observes": 93,
     "jours_moins_cher": 83,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -4681,7 +4681,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 89.7,
+    "part_moins_cher_pct": 88.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -4712,7 +4712,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/956/9781779525956.jpg",
    "url": "https://imusic.fr/music/9781779525956/gail-simone-2024-secret-six-by-gail-simone-omnibus-vol-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -5049,8 +5049,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 85,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -5061,7 +5061,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 89.9,
+    "part_moins_cher_pct": 88.9,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5092,7 +5092,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/762/9781401294762.jpg",
    "url": "https://imusic.fr/music/9781401294762/mike-carey-2019-lucifer-omnibus-volume-1-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 72.49,
    "variation": 2.0,
    "variation_pct": 2.8,
@@ -5373,8 +5373,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 91,
+    "jours_suivi": 95,
+    "jours_observes": 92,
     "jours_moins_cher": 82,
     "position_pct": 100,
     "rythme_jours": 5,
@@ -5385,7 +5385,7 @@
     "prix_habituel": 66.49,
     "ecart": -6.0,
     "ecart_pct": -9.0,
-    "part_moins_cher_pct": 89.5,
+    "part_moins_cher_pct": 88.5,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5416,7 +5416,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/999/9781779504999.jpg",
    "url": "https://imusic.fr/music/9781779504999/grant-morriso-2020-jla-by-grant-morrison-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 85.99,
    "variation": 0.5,
    "variation_pct": 0.6,
@@ -5741,8 +5741,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -5753,7 +5753,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 95.7,
+    "part_moins_cher_pct": 94.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -5784,7 +5784,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/043/9781779517043.jpg",
    "url": "https://imusic.fr/music/9781779517043/peter-j-tomasi-2023-batman-robin-by-tomasi-and-gleason-omnibus-2022-edition-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 85.99,
    "variation": 0.5,
    "variation_pct": 0.6,
@@ -6109,8 +6109,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -6121,7 +6121,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 95.7,
+    "part_moins_cher_pct": 94.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -6152,7 +6152,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/658/9781779506658.jpg",
    "url": "https://imusic.fr/music/9781779506658/james-tynion-iv-2020-batman-detective-comics-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 85.99,
    "variation": 0.5,
    "variation_pct": 0.6,
@@ -6477,8 +6477,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 4,
@@ -6489,7 +6489,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 95.7,
+    "part_moins_cher_pct": 94.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -6520,7 +6520,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/713/9781779524713.jpg",
    "url": "https://imusic.fr/music/9781779524713/geoff-johns-2024-absolute-superman-by-geoff-johns-gary-frank-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 85.99,
    "variation": 0.5,
    "variation_pct": 0.6,
@@ -6917,8 +6917,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 94,
+    "jours_suivi": 95,
+    "jours_observes": 95,
     "jours_moins_cher": 90,
     "position_pct": 100,
     "rythme_jours": 3,
@@ -6929,7 +6929,7 @@
     "prix_habituel": 78.99,
     "ecart": -7.0,
     "ecart_pct": -8.9,
-    "part_moins_cher_pct": 95.7,
+    "part_moins_cher_pct": 94.6,
     "deja_moins_cher": true,
     "saisir": false
    },
@@ -6953,6 +6953,62 @@
    ]
   },
   {
+   "id": "9781799504887",
+   "titre": "The Spectre by John Ostrander and Tom Mandrake Omnibus Vol. 1",
+   "artiste": "John Ostrander",
+   "media": "livre relié",
+   "image": "https://imusic.b-cdn.net/images/item/original/887/9781799504887.jpg",
+   "url": "https://imusic.fr/music/9781799504887/john-ostrander-2025-the-spectre-by-john-ostrander-and-tom-mandrake-omnibus-vol-1-livre-relie",
+   "statut": "disponible",
+   "livraison": "Livraison prévue 2026-12-16 - 2026-12-21",
+   "prix": 92.99,
+   "variation": null,
+   "variation_pct": null,
+   "variation_depuis": null,
+   "min_12m": 92.99,
+   "max_12m": 92.99,
+   "min_total": 92.99,
+   "max_total": 92.99,
+   "plus_bas_12m": true,
+   "plus_bas_total": true,
+   "suivi_depuis": "2026-12-14",
+   "releves": 1,
+   "series": [
+    [
+     "2026-12-14T17:19+00:00",
+     92.99
+    ]
+   ],
+   "a_saisir": false,
+   "statuts": [
+    [
+     "2026-12-14T17:19+00:00",
+     "disponible"
+    ]
+   ],
+   "journal": [
+    {
+     "date": "2026-12-14T17:19+00:00",
+     "prix": 92.99,
+     "precedent": null,
+     "variation": null,
+     "variation_pct": null,
+     "statut": "disponible"
+    }
+   ],
+   "indicateurs": {
+    "jours_suivi": null,
+    "jours_observes": null,
+    "jours_moins_cher": null,
+    "position_pct": null,
+    "rythme_jours": null,
+    "amplitude_moyenne": null,
+    "mouvements": null
+   },
+   "affaire": null,
+   "min_mensuel": null
+  },
+  {
    "id": "9781799509066",
    "titre": "Batman: Detective Comics by Ram V Omnibus",
    "artiste": "Ram V.",
@@ -6960,7 +7016,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/066/9781799509066.jpg",
    "url": "https://imusic.fr/music/9781799509066/ram-v-2026-batman-detective-comics-by-ram-v-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 101.49,
    "variation": null,
    "variation_pct": null,
@@ -7040,7 +7096,7 @@
    "image": "https://imusic.b-cdn.net/images/item/original/837/9781302969837.jpg",
    "url": "https://imusic.fr/music/9781302969837/jim-starlin-2026-silver-surfer-the-infinity-gauntlet-omnibus-livre-relie",
    "statut": "disponible",
-   "livraison": "Livraison prévue 2026-12-25 - 2027-01-19",
+   "livraison": "Livraison prévue 2026-12-30 - 2027-01-20",
    "prix": 112.99,
    "variation": 0.5,
    "variation_pct": 0.4,
@@ -7281,8 +7337,8 @@
     }
    ],
    "indicateurs": {
-    "jours_suivi": 94,
-    "jours_observes": 81,
+    "jours_suivi": 95,
+    "jours_observes": 82,
     "jours_moins_cher": 52,
     "position_pct": 100,
     "rythme_jours": 9,
@@ -7293,7 +7349,7 @@
     "prix_habituel": 111.99,
     "ecart": -1.0,
     "ecart_pct": -0.9,
-    "part_moins_cher_pct": 64.0,
+    "part_moins_cher_pct": 63.2,
     "deja_moins_cher": true,
     "saisir": false
    },
